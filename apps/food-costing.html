@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-title-bn="ফুড কস্টিং — রেসিপি অনুযায়ী খাবারের খরচ ও মার্জিন | রেজানুর উল্লাহ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Costing — Recipe-wise Food Cost &amp; Margin | Razanur Ullah</title>
+<meta name="description" content="Food Costing workbook/system for restaurants and hotels: recipe-wise ingredient costing, portion cost, selling price vs cost and margin visibility. Built from real use at Mughal Darbar Heritage Hotel &amp; Resort.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Food Costing — Recipe-wise Food Cost &amp; Margin | Razanur Ullah">
+<meta property="og:description" content="Decide menu prices with numbers, not guesswork. Recipe-wise costing, portion cost and clear margin visibility for restaurants and hotels.">
+<meta property="og:url" content="https://www.razanurullah.com/apps/food-costing.html">
+<meta property="og:image" content="https://www.razanurullah.com/assets/og-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Food Costing — Recipe-wise Food Cost &amp; Margin | Razanur Ullah">
+<meta name="twitter:description" content="Decide menu prices with numbers, not guesswork. Recipe-wise costing, portion cost and clear margin visibility for restaurants and hotels.">
+<meta name="twitter:image" content="https://www.razanurullah.com/assets/og-share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/app-detail.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">R</span>
+      <span><b data-en="Razanur Ullah" data-bn="রেজানুর উল্লাহ">Razanur Ullah</b><small data-en="GM · Mughal Darbar" data-bn="জিএম · মুঘল দরবার">GM · Mughal Darbar</small></span>
+    </a>
+    <a class="link" href="../index.html#ventures" data-en="← All apps" data-bn="← সব অ্যাপ">← All apps</a>
+    <div class="lang">
+      <button id="langEn" class="active" type="button">EN</button>
+      <button id="langBn" type="button">বাংলা</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="kicker" data-en="For restaurants &amp; hotels" data-bn="রেস্টুরেন্ট ও হোটেলের জন্য">For restaurants &amp; hotels</p>
+    <h1><span data-en="Food Costing — " data-bn="ফুড কস্টিং — ">Food Costing — </span><span class="gold-i" data-en="menu prices with numbers" data-bn="সংখ্যা দিয়ে মেনুর দাম">menu prices with numbers</span></h1>
+    <p class="lead" data-en="A food costing workbook/system that shows, item by item, what each recipe really costs per portion — so selling prices are decided with numbers, not guesswork. Built from real use at Mughal Darbar Heritage Hotel &amp; Resort." data-bn="একটি ফুড কস্টিং ওয়ার্কবুক/সিস্টেম, যা আইটেম অনুযায়ী দেখায় প্রতিটি রেসিপির প্রতি পোরশনে আসল খরচ কত — যাতে বিক্রয়মূল্য অনুমানে নয়, সংখ্যা দিয়ে ঠিক করা যায়। মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্টে বাস্তব ব্যবহার থেকে তৈরি।">A food costing workbook/system that shows, item by item, what each recipe really costs per portion — so selling prices are decided with numbers, not guesswork. Built from real use at Mughal Darbar Heritage Hotel &amp; Resort.</p>
+    <div class="badges">
+      <span class="badge" data-en="Recipe-wise costing" data-bn="রেসিপি অনুযায়ী কস্টিং">Recipe-wise costing</span>
+      <span class="badge" data-en="Portion cost" data-bn="পোরশন খরচ">Portion cost</span>
+      <span class="badge" data-en="Margin visibility" data-bn="মার্জিন স্পষ্ট দেখা">Margin visibility</span>
+      <span class="badge" data-en="Draft vs verified prices" data-bn="খসড়া বনাম যাচাই করা দাম">Draft vs verified prices</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="../assets/guides/food-costing-guide.pdf" data-en="Download guide (PDF)" data-bn="গাইড ডাউনলোড করুন (PDF)">Download guide (PDF)</a>
+      <a class="btn btn-wa" href="https://wa.me/8801737845239?text=Hello%2C%20I%20want%20to%20know%20about%20the%20Food%20Costing%20setup%20for%20my%20restaurant/hotel." target="_blank" rel="noopener" data-en="WhatsApp: 01737845239" data-bn="হোয়াটসঅ্যাপ: 01737845239">WhatsApp: 01737845239</a>
+      <a class="btn btn-dark" href="#how" data-en="How to use" data-bn="ব্যবহার বিধি">How to use</a>
+    </div>
+  </div>
+
+  <section id="overview">
+    <h2><span data-en="Overview — " data-bn="সংক্ষেপে — ">Overview — </span><span class="gold-i" data-en="what it does" data-bn="এটি কী করে">what it does</span></h2>
+    <p class="sub" data-en="Every menu item is broken down by its recipe: ingredients and quantities, priced at real purchase prices. From that, the system works out the cost of one portion and places it beside the selling price, so the margin on each item is visible at a glance." data-bn="প্রতিটি মেনু আইটেমকে তার রেসিপি অনুযায়ী ভাগ করা হয়: উপকরণ ও পরিমাণ, আসল কেনা দামে হিসাব করা। সেখান থেকে সিস্টেম এক পোরশনের খরচ বের করে বিক্রয়মূল্যের পাশে রাখে, যাতে প্রতিটি আইটেমের মার্জিন এক নজরে দেখা যায়।">Every menu item is broken down by its recipe: ingredients and quantities, priced at real purchase prices. From that, the system works out the cost of one portion and places it beside the selling price, so the margin on each item is visible at a glance.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">◈</div>
+        <h3 data-en="Who it is for" data-bn="কার জন্য">Who it is for</h3>
+        <p data-en="Restaurant and hotel owners, managers and chefs who set or review menu prices and want the cost behind each item in front of them." data-bn="রেস্টুরেন্ট ও হোটেলের মালিক, ম্যানেজার ও শেফদের জন্য — যারা মেনুর দাম ঠিক করেন বা পর্যালোচনা করেন এবং প্রতিটি আইটেমের পেছনের খরচ সামনে দেখতে চান।">Restaurant and hotel owners, managers and chefs who set or review menu prices and want the cost behind each item in front of them.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⬢</div>
+        <h3 data-en="Built from real use" data-bn="বাস্তব ব্যবহার থেকে তৈরি">Built from real use</h3>
+        <p data-en="This is not a theory template. It comes from day-to-day costing work at Mughal Darbar Heritage Hotel &amp; Resort, shaped by real recipes and real purchase prices." data-bn="এটি তত্ত্বের টেমপ্লেট নয়। মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্টের প্রতিদিনের কস্টিং কাজ থেকে এসেছে — বাস্তব রেসিপি ও আসল কেনা দাম দিয়ে গড়া।">This is not a theory template. It comes from day-to-day costing work at Mughal Darbar Heritage Hotel &amp; Resort, shaped by real recipes and real purchase prices.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◎</div>
+        <h3 data-en="Honest numbers" data-bn="সৎ সংখ্যা">Honest numbers</h3>
+        <p data-en="Draft prices stay clearly marked until they are verified with real purchase prices — and your own verified prices are never overwritten by estimates." data-bn="খসড়া দাম আসল কেনা দাম দিয়ে যাচাই না হওয়া পর্যন্ত স্পষ্টভাবে চিহ্নিত থাকে — আর আপনার নিজের যাচাই করা দাম কখনো অনুমান দিয়ে বদলে দেওয়া হয় না।">Draft prices stay clearly marked until they are verified with real purchase prices — and your own verified prices are never overwritten by estimates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2><span data-en="Features" data-bn="ফিচারসমূহ">Features</span></h2>
+    <p class="sub" data-en="Six things the system keeps in front of you for every item on the menu." data-bn="মেনুর প্রতিটি আইটেমের জন্য ছয়টি বিষয় সিস্টেম আপনার সামনে রাখে।">Six things the system keeps in front of you for every item on the menu.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">▦</div>
+        <h3 data-en="Recipe-wise ingredient costing" data-bn="রেসিপি অনুযায়ী উপকরণের খরচ">Recipe-wise ingredient costing</h3>
+        <p data-en="Each item lists its recipe ingredients with quantities, so the cost is built from what actually goes into the dish." data-bn="প্রতিটি আইটেমে রেসিপির উপকরণ ও পরিমাণ থাকে, যাতে খরচ তৈরি হয় পদে যা সত্যিই যায় তা থেকে।">Each item lists its recipe ingredients with quantities, so the cost is built from what actually goes into the dish.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◐</div>
+        <h3 data-en="Portion cost" data-bn="পোরশন খরচ">Portion cost</h3>
+        <p data-en="The recipe cost is divided down to one serving, giving a clear cost per portion for every item." data-bn="রেসিপির খরচকে এক পরিবেশনে ভাগ করে প্রতিটি আইটেমের প্রতি পোরশন খরচ স্পষ্টভাবে পাওয়া যায়।">The recipe cost is divided down to one serving, giving a clear cost per portion for every item.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⇄</div>
+        <h3 data-en="Selling price vs cost" data-bn="বিক্রয়মূল্য বনাম খরচ">Selling price vs cost</h3>
+        <p data-en="Portion cost sits beside the selling price, so you can compare the two directly before changing any price." data-bn="পোরশন খরচ বিক্রয়মূল্যের পাশে থাকে, যাতে দাম বদলানোর আগে দুটি সরাসরি তুলনা করা যায়।">Portion cost sits beside the selling price, so you can compare the two directly before changing any price.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◉</div>
+        <h3 data-en="Margin visibility" data-bn="মার্জিন স্পষ্ট দেখা">Margin visibility</h3>
+        <p data-en="See the margin on each item plainly, item by item, instead of discovering it only at month-end." data-bn="মাস শেষে জানার বদলে প্রতিটি আইটেমের মার্জিন আইটেম অনুযায়ী স্পষ্টভাবে দেখুন।">See the margin on each item plainly, item by item, instead of discovering it only at month-end.</p>
+      </div>
+      <div class="card">
+        <div class="ic">✎</div>
+        <h3 data-en="Draft vs verified" data-bn="খসড়া বনাম যাচাই করা">Draft vs verified</h3>
+        <p data-en="Estimated prices are clearly marked as draft until checked against real purchase prices, so nobody mistakes a guess for a fact." data-bn="আনুমানিক দাম আসল কেনা দামের সঙ্গে মিলিয়ে যাচাই না হওয়া পর্যন্ত খসড়া হিসেবে স্পষ্ট চিহ্নিত থাকে, যাতে কেউ অনুমানকে তথ্য ভেবে ভুল না করে।">Estimated prices are clearly marked as draft until checked against real purchase prices, so nobody mistakes a guess for a fact.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⬣</div>
+        <h3 data-en="Your prices stay yours" data-bn="আপনার দাম আপনারই থাকে">Your prices stay yours</h3>
+        <p data-en="Prices you have verified yourself are never overwritten by draft estimates — the system respects the owner's own numbers." data-bn="নিজে যাচাই করা দাম খসড়া অনুমান দিয়ে কখনো বদলে দেওয়া হয় না — সিস্টেম মালিকের নিজের সংখ্যাকে সম্মান করে।">Prices you have verified yourself are never overwritten by draft estimates — the system respects the owner's own numbers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2><span data-en="How to use" data-bn="ব্যবহার বিধি">How to use</span></h2>
+    <p class="sub" data-en="Seven steps, from listing your menu to a monthly margin review." data-bn="মেনু তালিকা থেকে মাসিক মার্জিন পর্যালোচনা পর্যন্ত সাতটি ধাপ।">Seven steps, from listing your menu to a monthly margin review.</p>
+    <div class="steps">
+      <div class="step"><div>
+        <h3 data-en="List your menu items" data-bn="মেনু আইটেমের তালিকা করুন">List your menu items</h3>
+        <p data-en="Write down every item you sell, exactly as it appears on your menu." data-bn="আপনি যা বিক্রি করেন, মেনুতে যেভাবে আছে ঠিক সেভাবে প্রতিটি আইটেম লিখে ফেলুন।">Write down every item you sell, exactly as it appears on your menu.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Add recipe ingredients and quantities" data-bn="রেসিপির উপকরণ ও পরিমাণ যোগ করুন">Add recipe ingredients and quantities</h3>
+        <p data-en="For each item, note the ingredients and how much of each goes into the recipe." data-bn="প্রতিটি আইটেমের জন্য উপকরণ ও রেসিপিতে প্রতিটির পরিমাণ কতটা যায় তা লিখুন।">For each item, note the ingredients and how much of each goes into the recipe.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Enter purchase prices" data-bn="কেনা দাম বসান">Enter purchase prices</h3>
+        <p data-en="Put in what you actually pay for each ingredient. If a price is not yet confirmed, mark it as draft." data-bn="প্রতিটি উপকরণে আপনি আসলে যা দেন তা বসান। কোনো দাম এখনো নিশ্চিত না হলে খসড়া হিসেবে চিহ্নিত করুন।">Put in what you actually pay for each ingredient. If a price is not yet confirmed, mark it as draft.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Portion cost is worked out" data-bn="পোরশন খরচ বের হয়ে আসে">Portion cost is worked out</h3>
+        <p data-en="The recipe cost is divided into portions, so each serving carries its own clear cost." data-bn="রেসিপির খরচ পোরশনে ভাগ হয়ে যায়, যাতে প্রতিটি পরিবেশনের নিজস্ব স্পষ্ট খরচ থাকে।">The recipe cost is divided into portions, so each serving carries its own clear cost.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Compare with the selling price" data-bn="বিক্রয়মূল্যের সঙ্গে তুলনা করুন">Compare with the selling price</h3>
+        <p data-en="Place the portion cost beside the selling price and see the margin on that item." data-bn="পোরশন খরচ বিক্রয়মূল্যের পাশে রেখে ওই আইটেমের মার্জিন দেখুন।">Place the portion cost beside the selling price and see the margin on that item.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Mark draft vs verified" data-bn="খসড়া ও যাচাই করা আলাদা করুন">Mark draft vs verified</h3>
+        <p data-en="As real purchase prices come in, verify the drafts. Verified prices are then protected from estimates." data-bn="আসল কেনা দাম এলে খসড়াগুলো যাচাই করুন। যাচাই করা দাম তখন অনুমান থেকে সুরক্ষিত থাকে।">As real purchase prices come in, verify the drafts. Verified prices are then protected from estimates.</p>
+      </div></div>
+      <div class="step"><div>
+        <h3 data-en="Review margins monthly" data-bn="প্রতি মাসে মার্জিন পর্যালোচনা করুন">Review margins monthly</h3>
+        <p data-en="Once a month, look over item margins and purchase prices together, and adjust menu prices with numbers in hand." data-bn="মাসে একবার আইটেমের মার্জিন ও কেনা দাম একসঙ্গে দেখুন, আর হাতে সংখ্যা নিয়ে মেনুর দাম ঠিক করুন।">Once a month, look over item margins and purchase prices together, and adjust menu prices with numbers in hand.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2><span data-en="Watch" data-bn="ভিডিও দেখুন">Watch</span></h2>
+    <p class="sub" data-en="A short introduction, then a step-by-step walkthrough with a worked example." data-bn="প্রথমে সংক্ষিপ্ত পরিচিতি, তারপর উদাহরণসহ ধাপে ধাপে পুরো ব্যবহার।">A short introduction, then a step-by-step walkthrough with a worked example.</p>
+    <div class="video-grid">
+      <div class="vcard">
+        <video controls preload="none" poster="../assets/posters/food-costing-promo.jpg" src="../assets/videos/food-costing-promo.mp4"></video>
+        <div class="vbody">
+          <h3 data-en="Food Costing in one minute" data-bn="এক মিনিটে ফুড কস্টিং">Food Costing in one minute</h3>
+          <p data-en="Why guessing menu prices is risky — and how recipe cost, portion cost and visible margin change the decision." data-bn="অনুমানে মেনুর দাম ঠিক করা কেন ঝুঁকিপূর্ণ — আর রেসিপি খরচ, পোরশন খরচ ও স্পষ্ট মার্জিন কীভাবে সিদ্ধান্ত বদলে দেয়।">Why guessing menu prices is risky — and how recipe cost, portion cost and visible margin change the decision.</p>
+        </div>
+      </div>
+      <div class="vcard">
+        <video controls preload="none" poster="../assets/posters/food-costing-tutorial.jpg" src="../assets/videos/food-costing-tutorial.mp4"></video>
+        <div class="vbody">
+          <h3 data-en="Full tutorial — step by step" data-bn="সম্পূর্ণ টিউটোরিয়াল — ধাপে ধাপে">Full tutorial — step by step</h3>
+          <p data-en="Listing items, entering recipes and purchase prices, reading portion cost and margin, draft vs verified, and the monthly review." data-bn="আইটেম তালিকা, রেসিপি ও কেনা দাম বসানো, পোরশন খরচ ও মার্জিন পড়া, খসড়া বনাম যাচাই করা, আর মাসিক পর্যালোচনা।">Listing items, entering recipes and purchase prices, reading portion cost and margin, draft vs verified, and the monthly review.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2><span data-en="Pricing &amp; setup" data-bn="দাম ও সেটআপ">Pricing &amp; setup</span></h2>
+    <p class="sub" data-en="Food Costing is set up around your own menu, so the price is settled by discussion — not a fixed tag for every kitchen." data-bn="ফুড কস্টিং আপনার নিজের মেনু ঘিরে সেটআপ করা হয়, তাই দাম আলোচনা করে ঠিক করা হয় — সব রান্নাঘরের জন্য এক নির্দিষ্ট দাম নয়।">Food Costing is set up around your own menu, so the price is settled by discussion — not a fixed tag for every kitchen.</p>
+    <div class="price-panel">
+      <p class="price"><span data-en="Price on discussion" data-bn="আলোচনা সাপেক্ষে দাম">Price on discussion</span> <small data-en="(custom setup with your menu)" data-bn="(আপনার মেনু দিয়ে কাস্টম সেটআপ)">(custom setup with your menu)</small></p>
+      <ol class="order-steps">
+        <li data-en="Message on WhatsApp (01737845239) and share your menu items." data-bn="হোয়াটসঅ্যাপে (01737845239) মেসেজ করে আপনার মেনু আইটেম জানান।">Message on WhatsApp (01737845239) and share your menu items.</li>
+        <li data-en="We discuss your recipes, purchase prices and what needs verifying." data-bn="আপনার রেসিপি, কেনা দাম ও কোনগুলো যাচাই দরকার তা নিয়ে আলোচনা হবে।">We discuss your recipes, purchase prices and what needs verifying.</li>
+        <li data-en="Price and setup scope are agreed before any work begins." data-bn="কাজ শুরুর আগেই দাম ও সেটআপের পরিধি ঠিক করে নেওয়া হয়।">Price and setup scope are agreed before any work begins.</li>
+        <li data-en="Setup is delivered with structure documentation (PDF); files and accounts stay in the owner's name." data-bn="সেটআপের সঙ্গে স্ট্রাকচার ডকুমেন্টেশন (PDF) দেওয়া হয়; ফাইল ও অ্যাকাউন্ট মালিকের নামেই থাকে।">Setup is delivered with structure documentation (PDF); files and accounts stay in the owner's name.</li>
+      </ol>
+      <div class="cta-row">
+        <a class="btn btn-wa" href="https://wa.me/8801737845239?text=Hello%2C%20I%20want%20to%20discuss%20the%20price%20and%20setup%20of%20Food%20Costing%20for%20my%20menu." target="_blank" rel="noopener" data-en="Discuss on WhatsApp" data-bn="হোয়াটসঅ্যাপে আলোচনা করুন">Discuss on WhatsApp</a>
+        <a class="btn btn-gold" href="../assets/guides/food-costing-guide.pdf" data-en="Read the guide first (PDF)" data-bn="আগে গাইডটি পড়ুন (PDF)">Read the guide first (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2><span data-en="Common questions" data-bn="সাধারণ প্রশ্ন">Common questions</span></h2>
+    <p class="sub" data-en="Straight answers before you decide." data-bn="সিদ্ধান্তের আগে সরাসরি উত্তর।">Straight answers before you decide.</p>
+    <details>
+      <summary data-en="Who is Food Costing for?" data-bn="ফুড কস্টিং কার জন্য?">Who is Food Costing for?</summary>
+      <p data-en="Restaurant and hotel owners, managers and chefs — anyone who sets menu prices and wants to see the recipe cost, portion cost and margin behind each item." data-bn="রেস্টুরেন্ট ও হোটেলের মালিক, ম্যানেজার ও শেফদের জন্য — যারা মেনুর দাম ঠিক করেন এবং প্রতিটি আইটেমের রেসিপি খরচ, পোরশন খরচ ও মার্জিন দেখতে চান।">Restaurant and hotel owners, managers and chefs — anyone who sets menu prices and wants to see the recipe cost, portion cost and margin behind each item.</p>
+    </details>
+    <details>
+      <summary data-en="Do I need all my purchase prices verified before starting?" data-bn="শুরু করার আগে কি সব কেনা দাম যাচাই করা থাকতে হবে?">Do I need all my purchase prices verified before starting?</summary>
+      <p data-en="No. Prices that are not yet confirmed are entered as clearly marked drafts, then verified as real purchase prices come in. The marking keeps estimates from being mistaken for facts." data-bn="না। যেসব দাম এখনো নিশ্চিত নয়, সেগুলো স্পষ্ট চিহ্নিত খসড়া হিসেবে বসানো হয়, তারপর আসল কেনা দাম এলে যাচাই করা হয়। এই চিহ্ন অনুমানকে তথ্য ভেবে ভুল করা থেকে বাঁচায়।">No. Prices that are not yet confirmed are entered as clearly marked drafts, then verified as real purchase prices come in. The marking keeps estimates from being mistaken for facts.</p>
+    </details>
+    <details>
+      <summary data-en="Will estimates overwrite prices I have verified myself?" data-bn="আমার নিজের যাচাই করা দাম কি অনুমান দিয়ে বদলে যাবে?">Will estimates overwrite prices I have verified myself?</summary>
+      <p data-en="No. Your own verified prices are never overwritten by draft estimates. That rule is built into how the workbook is maintained." data-bn="না। আপনার নিজের যাচাই করা দাম খসড়া অনুমান দিয়ে কখনো বদলে দেওয়া হয় না। এই নিয়ম ওয়ার্কবুক রক্ষণাবেক্ষণের মধ্যেই গাঁথা।">No. Your own verified prices are never overwritten by draft estimates. That rule is built into how the workbook is maintained.</p>
+    </details>
+    <details>
+      <summary data-en="What does the setup include?" data-bn="সেটআপে কী কী থাকে?">What does the setup include?</summary>
+      <p data-en="A custom setup built around your menu items and recipes, delivered with structure documentation as a PDF. Files and accounts remain in the owner's name." data-bn="আপনার মেনু আইটেম ও রেসিপি ঘিরে কাস্টম সেটআপ, সঙ্গে PDF আকারে স্ট্রাকচার ডকুমেন্টেশন। ফাইল ও অ্যাকাউন্ট মালিকের নামেই থাকে।">A custom setup built around your menu items and recipes, delivered with structure documentation as a PDF. Files and accounts remain in the owner's name.</p>
+    </details>
+    <details>
+      <summary data-en="What is the price?" data-bn="দাম কত?">What is the price?</summary>
+      <p data-en="Price is on discussion, because the setup is customised to your menu. Message on WhatsApp at 01737845239 and we will agree the scope and price before work begins." data-bn="দাম আলোচনা সাপেক্ষে, কারণ সেটআপ আপনার মেনু অনুযায়ী কাস্টম করা হয়। 01737845239 নম্বরে হোয়াটসঅ্যাপে মেসেজ করুন — কাজ শুরুর আগেই পরিধি ও দাম ঠিক করে নেওয়া হবে।">Price is on discussion, because the setup is customised to your menu. Message on WhatsApp at 01737845239 and we will agree the scope and price before work begins.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p data-en="Razanur Ullah · GM, Mughal Darbar Heritage Hotel &amp; Resort" data-bn="রেজানুর উল্লাহ · জিএম, মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্ট">Razanur Ullah · GM, Mughal Darbar Heritage Hotel &amp; Resort</p>
+      <a class="back" href="../index.html#ventures" data-en="← Back to all apps" data-bn="← সব অ্যাপে ফিরে যান">← Back to all apps</a>
+    </div>
+    <div>
+      <p data-en="WhatsApp: 01737845239 · razanurullah.com" data-bn="হোয়াটসঅ্যাপ: 01737845239 · razanurullah.com">WhatsApp: 01737845239 · razanurullah.com</p>
+    </div>
+  </div>
+</footer>
+<script src="../assets/app-detail.js"></script>
+</body>
+</html>
