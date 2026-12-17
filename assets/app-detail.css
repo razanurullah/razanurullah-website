@@ -54,3 +54,45 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0 44px;color:var(--mis
 footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
 .back{display:inline-block;margin-top:8px;color:var(--mist);text-decoration:none}.back:hover{color:var(--gold-2)}
 @media(max-width:560px){.wrap{padding:0 16px}.hero{padding:42px 0 22px}.btn{width:100%;justify-content:center}.nav a.link{display:none}}
+
+/* --- audit fixes: contrast, tap targets, overflow, sticky CTA, focus --- */
+:root{--wa:#0e7a3e}
+body{overflow-x:clip}
+::selection{background:var(--gold);color:#1a1206}
+:focus-visible{outline:2.5px solid var(--gold-2);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--gold);color:#1a1206;font-weight:700;padding:12px 18px;border-radius:0 0 14px 14px;text-decoration:none;transition:top .2s}
+.skip:focus{top:0}
+.lang button{min-height:44px}
+.nav a.link{padding:10px 4px}
+.btn{font-family:inherit;cursor:pointer;min-height:48px;text-align:center;justify-content:center}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.card,.step,.vcard,.step>div{min-width:0}
+video,img{max-width:100%}
+h1,h2,.price{overflow-wrap:break-word}
+p a,footer a,.order-steps{overflow-wrap:anywhere}
+summary{padding:10px 0;min-height:44px}
+details{padding:8px 20px 14px}
+footer a{display:inline-block;padding:6px 2px}
+.back{padding:10px 2px}
+html[lang="bn"] body{line-height:1.75}
+html[lang="bn"] h1{line-height:1.28}
+.sticky-cta{display:none}
+@media(max-width:700px){
+  body{padding-bottom:86px}
+  .sticky-cta{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(4,11,26,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .sticky-cta .btn{flex:1;width:auto;padding:13px 10px;font-size:15px}
+}
+@media(max-width:560px){
+  .hero{padding:34px 0 18px}
+  .badges{margin:16px 0}
+  .cta-row{display:grid;grid-template-columns:1fr 1fr;margin:20px 0 4px}
+  .cta-row .btn{width:auto;padding:13px 10px;font-size:14.5px}
+  .cta-row .btn:first-child{grid-column:1/-1}
+  .price-panel{padding:24px 20px}
+  section{padding:30px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.skip{transition:none}
+  .btn:hover{transform:none}
+}
