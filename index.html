@@ -146,11 +146,11 @@
   .hero h1 .line>span{display:inline-block;animation:rise 1.05s var(--ease) both}
   .hero h1 .line:nth-child(2)>span{animation-delay:.13s}
   @keyframes rise{from{transform:translateY(112%);opacity:0}to{transform:none;opacity:1}}
-  .hero-lead{margin-top:22px;color:var(--mist);font-size:17.5px;line-height:1.72;max-width:34em;animation:fadeUp 1s .42s var(--ease) both}
+  .hero-lead{margin-top:16px;color:var(--mist);font-size:17.5px;line-height:1.72;max-width:34em;animation:fadeUp 1s .42s var(--ease) both}
   .hero-lead strong{color:#fff;font-weight:600}
   .hero-lead .gold-strong{color:var(--gold-3)}
   @keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
-  .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px;animation:fadeUp 1s .56s var(--ease) both}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;animation:fadeUp 1s .56s var(--ease) both}
   .hero-proof{display:flex;flex-wrap:wrap;gap:11px 24px;margin-top:36px;padding-top:26px;border-top:1px solid var(--line);animation:fadeUp 1s .7s var(--ease) both}
   .proof-item{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:var(--mist);line-height:1.45}
   .proof-item::before{content:"✓";width:21px;height:21px;flex:none;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-2);font-size:11px;font-weight:800;display:grid;place-items:center}
@@ -158,24 +158,24 @@
 
   /* hero v2 — premium, model-beating: badge, role line, huge
      headline, glass stat cards, static motto (no ticker) */
-  .hero{padding:172px 0 92px}
+  .hero{padding:138px 0 56px}
   .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
     radial-gradient(560px 380px at 18% 8%,rgba(230,200,119,.14),transparent 62%),
     radial-gradient(700px 520px at 86% 42%,rgba(201,162,75,.20),transparent 64%)}
-  .hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-3);background:linear-gradient(120deg,rgba(201,162,75,.20),rgba(201,162,75,.07));border:1px solid rgba(230,200,119,.55);border-radius:999px;padding:11px 20px;box-shadow:0 14px 36px rgba(2,6,16,.4),inset 0 1px 0 rgba(255,255,255,.14);animation:fadeUp .9s var(--ease) both}
-  html[lang="bn"] .hero-badge{letter-spacing:.02em;text-transform:none;font-size:14.5px}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;max-width:100%;font-size:clamp(9px,2.6vw,12.5px);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-3);background:linear-gradient(120deg,rgba(201,162,75,.20),rgba(201,162,75,.07));border:1px solid rgba(230,200,119,.55);border-radius:999px;padding:9px 16px;box-shadow:0 14px 36px rgba(2,6,16,.4),inset 0 1px 0 rgba(255,255,255,.14);animation:fadeUp .9s var(--ease) both}
+  html[lang="bn"] .hero-badge{letter-spacing:.01em;text-transform:none;font-size:clamp(10px,3vw,14.5px)}
   .hero-badge .star{color:var(--gold-2);font-size:14px;line-height:1}
-  .role-line{margin-top:22px;font-size:13px;font-weight:800;letter-spacing:.30em;text-transform:uppercase;color:var(--mist);animation:fadeUp .9s .12s var(--ease) both}
+  .role-line{margin-top:14px;white-space:nowrap;font-size:clamp(9.5px,2.8vw,13px);font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mist);animation:fadeUp .9s .12s var(--ease) both}
   .role-line b{color:#fff;font-weight:800}
-  .role-line .sep{color:var(--gold);margin:0 10px;letter-spacing:0}
-  html[lang="bn"] .role-line{letter-spacing:.04em;text-transform:none;font-size:15px}
-  .hero h1{font-size:clamp(52px,6.4vw,86px);line-height:1.04;margin-top:20px}
+  .role-line .sep{color:var(--gold);margin:0 6px;letter-spacing:0}
+  html[lang="bn"] .role-line{letter-spacing:.02em;text-transform:none;font-size:clamp(10.5px,3.2vw,15px)}
+  .hero h1{font-size:clamp(44px,5.6vw,74px);line-height:1.04;margin-top:14px}
   .hero h1 .line:nth-child(3)>span{animation-delay:.26s}
-  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:38px;animation:fadeUp 1s .82s var(--ease) both}
-  .hstat{background:linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.02));border:1px solid rgba(201,162,75,.32);border-radius:18px;padding:19px 18px 17px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 44px rgba(2,6,16,.38);transition:transform .35s var(--ease),border-color .35s}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px;animation:fadeUp 1s .82s var(--ease) both}
+  .hstat{background:linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.02));border:1px solid rgba(201,162,75,.32);border-radius:16px;padding:14px 14px 12px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 44px rgba(2,6,16,.38);transition:transform .35s var(--ease),border-color .35s}
   .hstat:hover{transform:translateY(-4px);border-color:rgba(230,200,119,.65)}
-  .hstat .n{font-size:clamp(24px,2.6vw,33px);font-weight:800;line-height:1.08;letter-spacing:-.02em;background:linear-gradient(100deg,#fff,var(--gold-3) 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hstat .t{margin-top:7px;font-size:12.5px;font-weight:600;line-height:1.5;color:var(--mist)}
+  .hstat .n{font-size:clamp(21px,2.3vw,28px);font-weight:800;line-height:1.08;letter-spacing:-.02em;background:linear-gradient(100deg,#fff,var(--gold-3) 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hstat .t{margin-top:4px;font-size:12.5px;font-weight:600;line-height:1.5;color:var(--mist)}
   html[lang="bn"] .hstat .t{font-size:13.5px}
   .motto{display:flex;align-items:center;gap:20px;justify-content:center;padding:30px 24px 6px;text-align:center}
   .motto::before,.motto::after{content:"";height:1px;flex:1;max-width:300px;background:linear-gradient(90deg,transparent,rgba(201,162,75,.65))}
@@ -208,17 +208,17 @@
      overlapping its bottom, then role pill, headline, intro,
      two full-width stacked CTAs, proof chips */
   @media (max-width:920px){
-    .hero{padding-top:104px;padding-bottom:64px}
+    .hero{padding-top:96px;padding-bottom:44px}
     .hero-grid{display:flex;flex-direction:column;align-items:stretch;text-align:center}
     .hero-copy{display:contents}
     .portrait-col{order:1}
-    .hero-badge{order:2;align-self:center;margin-top:48px}
-    .role-line{order:3;margin-top:18px}
-    .hero h1{order:4;margin-top:16px}
-    .hero-lead{order:5;margin:20px auto 0}
-    .hero-actions{order:6;flex-direction:column;flex-wrap:nowrap;margin-top:28px}
+    .hero-badge{order:2;align-self:center;margin-top:34px}
+    .role-line{order:3;margin-top:12px}
+    .hero h1{order:4;margin-top:12px}
+    .hero-lead{order:5;margin:14px auto 0}
+    .hero-actions{order:6;flex-direction:column;flex-wrap:nowrap;margin-top:20px}
     .hero-actions .btn{width:100%;min-height:58px;font-size:16.5px;border-radius:16px}
-    .hero-stats{order:7;margin-top:26px;text-align:left}
+    .hero-stats{order:7;margin-top:20px;text-align:left}
     .portrait-frame{max-width:min(79vw,372px);aspect-ratio:1/.99}
     .portrait{height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 74%,transparent 99%);mask-image:linear-gradient(180deg,#000 74%,transparent 99%)}
     .portrait img{width:108%;max-width:none;margin-left:-4%}
@@ -226,16 +226,16 @@
     .follow-chip{display:none}
   }
   @media (max-width:560px){
-    .hero{padding-top:92px}
-    .hero-badge{font-size:10.5px;letter-spacing:.06em;padding:9px 14px;max-width:96vw;text-align:center;margin-top:42px}
-    html[lang="bn"] .hero-badge{font-size:13px;letter-spacing:0}
-    .role-line{font-size:10.5px;letter-spacing:.16em;line-height:1.9}
-    html[lang="bn"] .role-line{font-size:13.5px;letter-spacing:.02em}
-    .hero h1{font-size:40px}
+    .hero{padding-top:88px}
+    .hero-badge{font-size:clamp(8.5px,2.55vw,10.5px);letter-spacing:.03em;padding:8px 10px;max-width:100%;text-align:center;margin-top:32px}
+    html[lang="bn"] .hero-badge{font-size:clamp(9.5px,2.9vw,13px);letter-spacing:0}
+    .role-line{font-size:clamp(8.5px,2.7vw,10.5px);letter-spacing:.10em;line-height:1.4}
+    html[lang="bn"] .role-line{font-size:clamp(10px,3.2vw,13.5px);letter-spacing:.01em}
+    .hero h1{font-size:36px}
     .hero-stats{gap:9px}
-    .hstat{padding:14px 12px 13px;border-radius:15px}
-    .hstat .n{font-size:21px}
-    .hstat .t{font-size:11.5px}
+    .hstat{padding:11px 10px 10px;border-radius:14px}
+    .hstat .n{font-size:19px}
+    .hstat .t{font-size:11px}
     .motto{gap:12px;padding-top:24px}
     .motto span{white-space:normal}
     .hero-lead{font-size:15.5px;line-height:1.66}
@@ -596,6 +596,62 @@
     .bottom-nav a.center{color:var(--gold-2)}
   }
 
+  /* Compact homepage pass (19 Dec 2026) — tighter sections, premium kept */
+  section{padding:64px 0}
+  .sec-head h2,.journey-left h2,.contact h2{font-size:clamp(29px,4vw,42px)}
+  .sec-head p,.contact .lead,.journey-left>p{margin-top:12px;font-size:16px}
+  .kicker{padding:7px 14px;margin-bottom:14px}
+  .stats{margin-top:56px}.stat{padding:22px 14px 24px}.stat .n{font-size:clamp(25px,3.4vw,35px)}
+  .about-grid,.venture-grid,.audience-grid,.svc-grid,.exp-grid,.edu-grid,.legal-grid{gap:16px}
+  .about-card{padding:30px 28px}.about-card p+p{margin-top:12px}
+  .principle{padding-top:18px}.principle-in{padding:16px 18px}
+  .fact-strip{gap:12px;margin-top:16px}.fact{padding:16px}
+  .app-main{padding:30px 30px 26px}.app-cat{margin-top:14px}
+  .app-main h3{font-size:clamp(26px,3.4vw,34px)}
+  .check-list{margin-top:18px;gap:10px 20px}.app-actions{margin-top:22px}
+  .price-panel{padding:30px 28px}.price-rows{margin-top:14px}
+  .price-row{padding:11px 4px}.price-note{margin-top:12px}
+  .phone{margin:18px auto 2px}
+  .steps{gap:14px;margin-top:18px}.step{padding:18px}
+  .venture-grid{margin-top:18px}.v-visual{height:168px;padding:18px 22px}
+  .v-head h3{font-size:23px}.v-body{padding:20px 22px 22px}
+  .v-stats{gap:12px;margin-top:16px;padding-top:14px}.v-link{padding-top:14px}
+  .channel-card{padding:24px 26px}.channel-row{padding:15px 0}
+  .aud-stack{gap:12px}.aud-card{padding:17px 20px}
+  .journey-grid{gap:38px}.era{margin-top:24px;padding-top:16px}
+  .year-tab{padding:10px 4px;min-height:46px}
+  .big-year{font-size:clamp(52px,7.5vw,84px)}
+  .journey-card{margin-top:20px;padding:26px 28px}
+  .journey-card .org-line{padding-bottom:15px}
+  .journey-card>p{margin-top:15px;line-height:1.68}
+  .journey-chips{gap:8px;margin-top:18px}.journey-chips span{padding:8px 13px}
+  .svc{padding:27px 25px}.svc .tags{margin-top:15px}
+  .svc-cta{margin-top:16px;padding:24px 26px}
+  .media-grid{gap:36px}.watch-pill{margin-top:20px;padding:12px 21px;min-height:50px}
+  .topics{margin-top:18px}.quote-stack{gap:12px}
+  .quote-card{padding:21px 23px 18px 27px}
+  .exp-card{padding:22px 21px}.edu-head{margin:38px 0 16px;font-size:23px}
+  .edu{padding:19px 21px;gap:15px}
+  .faq{margin-top:18px;padding:22px 24px}.faq-grid{gap:11px;margin-top:14px}
+  .faq-item{padding:0 16px}.faq-item summary{padding:13px 0;min-height:50px}
+  .faq-item p{padding:0 0 15px}
+  .legal-card{padding:23px 22px}.legal-card ul{gap:9px}.legal-note{margin-top:16px}
+  .contact-grid{gap:38px}.contact-actions{margin-top:22px}
+  .c-list{gap:10px}.c-item{padding:12px 15px;min-height:62px}
+  footer{padding:26px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .motto{padding:18px 24px 2px}
+  @media (max-width:920px){.journey-grid,.media-grid,.contact-grid{gap:26px}}
+  @media (max-width:700px){section{padding:44px 0}}
+  @media (max-width:560px){
+    .about-card{padding:22px 18px}.app-main{padding:22px 18px}
+    .price-panel{padding:24px 18px}.v-visual{height:148px;padding:15px 17px}
+    .v-body{padding:17px 17px 19px}.channel-card{padding:20px 17px}
+    .journey-card{padding:21px 17px}.faq{padding:18px 15px}
+    .legal-card{padding:20px 17px}.svc{padding:22px 19px}
+    .svc-cta{padding:20px 19px}.quote-card{padding:18px 18px 15px 22px}
+    .exp-card{padding:19px 17px}.edu{padding:16px 17px}
+    .stat{padding:17px 10px 18px}.motto{padding-top:14px}
+  }
   :focus-visible{outline:3px solid var(--gold-2);outline-offset:3px;border-radius:6px}
   @media print{
     .nav,#thread,.to-top,.toast,.bottom-nav{display:none!important}
@@ -1134,8 +1190,8 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
       <div class="media-grid">
         <div class="rv-l">
           <p class="kicker" data-en="Media — Razanur Talks" data-bn="মিডিয়া — Razanur Talks">Media — Razanur Talks</p>
-          <h2 style="font-size:clamp(33px,4.8vw,50px);font-weight:800;letter-spacing:-.025em"><span data-en="Watch the talks," data-bn="ভিডিও দেখুন,">Watch the talks,</span> <span class="gold-i" data-en="feel the change." data-bn="বদলটা অনুভব করুন।">feel the change.</span></h2>
-          <p class="lead" style="margin-top:18px">
+          <h2 style="font-size:clamp(29px,4vw,42px);font-weight:800;letter-spacing:-.025em"><span data-en="Watch the talks," data-bn="ভিডিও দেখুন,">Watch the talks,</span> <span class="gold-i" data-en="feel the change." data-bn="বদলটা অনুভব করুন।">feel the change.</span></h2>
+          <p class="lead" style="margin-top:12px">
             <strong>Razanur Talks</strong>
             <span data-en="— a Bengali motivational platform on Facebook with 13,700+ followers. New talks on discipline, time, self-belief and leadership, in the language of home." data-bn="— Facebook-এ ১৩,৭০০+ ফলোয়ারের বাংলা মোটিভেশনাল প্ল্যাটফর্ম। শৃঙ্খলা, সময়, আত্মবিশ্বাস আর নেতৃত্ব নিয়ে নতুন নতুন কথা, ঘরের ভাষায়।">— a Bengali motivational platform on Facebook with 13,700+ followers. New talks on discipline, time, self-belief and leadership, in the language of home.</span>
           </p>
