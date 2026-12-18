@@ -158,6 +158,35 @@
   .proof-item::before{content:"✓";width:21px;height:21px;flex:none;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold-2);font-size:11px;font-weight:800;display:grid;place-items:center}
   .proof-item strong{color:#fff;font-weight:700}
 
+  /* hero v2 — premium, model-beating: badge, role line, huge
+     headline, glass stat cards, static motto (no ticker) */
+  .hero{padding:172px 0 92px}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+    radial-gradient(560px 380px at 18% 8%,rgba(230,200,119,.14),transparent 62%),
+    radial-gradient(700px 520px at 86% 42%,rgba(201,162,75,.20),transparent 64%)}
+  .hero-badge{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-3);background:linear-gradient(120deg,rgba(201,162,75,.20),rgba(201,162,75,.07));border:1px solid rgba(230,200,119,.55);border-radius:999px;padding:11px 20px;box-shadow:0 14px 36px rgba(2,6,16,.4),inset 0 1px 0 rgba(255,255,255,.14);animation:fadeUp .9s var(--ease) both}
+  html[lang="bn"] .hero-badge{letter-spacing:.02em;text-transform:none;font-size:14.5px}
+  .hero-badge .star{color:var(--gold-2);font-size:14px;line-height:1}
+  .role-line{margin-top:22px;font-size:13px;font-weight:800;letter-spacing:.30em;text-transform:uppercase;color:var(--mist);animation:fadeUp .9s .12s var(--ease) both}
+  .role-line b{color:#fff;font-weight:800}
+  .role-line .sep{color:var(--gold);margin:0 10px;letter-spacing:0}
+  html[lang="bn"] .role-line{letter-spacing:.04em;text-transform:none;font-size:15px}
+  .hero h1{font-size:clamp(52px,6.4vw,86px);line-height:1.04;margin-top:20px}
+  .hero h1 .line:nth-child(3)>span{animation-delay:.26s}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:38px;animation:fadeUp 1s .82s var(--ease) both}
+  .hstat{background:linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.02));border:1px solid rgba(201,162,75,.32);border-radius:18px;padding:19px 18px 17px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 44px rgba(2,6,16,.38);transition:transform .35s var(--ease),border-color .35s}
+  .hstat:hover{transform:translateY(-4px);border-color:rgba(230,200,119,.65)}
+  .hstat .n{font-size:clamp(24px,2.6vw,33px);font-weight:800;line-height:1.08;letter-spacing:-.02em;background:linear-gradient(100deg,#fff,var(--gold-3) 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hstat .t{margin-top:7px;font-size:12.5px;font-weight:600;line-height:1.5;color:var(--mist)}
+  html[lang="bn"] .hstat .t{font-size:13.5px}
+  .motto{display:flex;align-items:center;gap:20px;justify-content:center;padding:30px 24px 6px;text-align:center}
+  .motto::before,.motto::after{content:"";height:1px;flex:1;max-width:300px;background:linear-gradient(90deg,transparent,rgba(201,162,75,.65))}
+  .motto::after{background:linear-gradient(90deg,rgba(201,162,75,.65),transparent)}
+  .motto span{font-family:var(--serif-it);font-style:italic;font-size:clamp(19px,2.6vw,27px);font-weight:600;letter-spacing:.14em;color:var(--gold-3);white-space:nowrap}
+  .motto .diamond{color:var(--gold);font-style:normal;font-size:.62em;vertical-align:.28em;margin:0 .45em}
+  /* Mughal arch glow behind portrait — identity, not a box */
+  .portrait-frame::before{content:"";position:absolute;inset:-4% 4% 0;border:1.5px solid rgba(201,162,75,.38);border-bottom:none;border-radius:999px 999px 0 0;box-shadow:0 0 70px rgba(201,162,75,.16),inset 0 0 60px rgba(201,162,75,.07);z-index:0;pointer-events:none}
+
   /* portrait — true cut-out: transparent background, no frame,
      no border, no box. The page background IS the photo background;
      edges feather and the torso dissolves into the page. */
@@ -186,12 +215,13 @@
     .hero-grid{display:flex;flex-direction:column;align-items:stretch;text-align:center}
     .hero-copy{display:contents}
     .portrait-col{order:1}
-    .role-pill{order:2;align-self:center;margin-top:46px}
-    .hero h1{order:3;margin-top:20px}
-    .hero-lead{order:4;margin:20px auto 0}
-    .hero-actions{order:5;flex-direction:column;flex-wrap:nowrap;margin-top:28px}
+    .hero-badge{order:2;align-self:center;margin-top:48px}
+    .role-line{order:3;margin-top:18px}
+    .hero h1{order:4;margin-top:16px}
+    .hero-lead{order:5;margin:20px auto 0}
+    .hero-actions{order:6;flex-direction:column;flex-wrap:nowrap;margin-top:28px}
     .hero-actions .btn{width:100%;min-height:58px;font-size:16.5px;border-radius:16px}
-    .hero-proof{order:6;justify-content:center;text-align:left}
+    .hero-stats{order:7;margin-top:26px;text-align:left}
     .portrait-frame{max-width:min(79vw,372px);aspect-ratio:1/.99}
     .portrait{height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 74%,transparent 99%);mask-image:linear-gradient(180deg,#000 74%,transparent 99%)}
     .portrait img{width:108%;max-width:none;margin-left:-4%}
@@ -200,9 +230,17 @@
   }
   @media (max-width:560px){
     .hero{padding-top:92px}
-    .role-pill{font-size:10.5px;letter-spacing:.08em;padding:9px 14px;white-space:nowrap;margin-top:40px}
-    html[lang="bn"] .role-pill{font-size:13px;letter-spacing:0}
-    .hero h1{font-size:37px}
+    .hero-badge{font-size:10.5px;letter-spacing:.06em;padding:9px 14px;max-width:96vw;text-align:center;margin-top:42px}
+    html[lang="bn"] .hero-badge{font-size:13px;letter-spacing:0}
+    .role-line{font-size:10.5px;letter-spacing:.16em;line-height:1.9}
+    html[lang="bn"] .role-line{font-size:13.5px;letter-spacing:.02em}
+    .hero h1{font-size:40px}
+    .hero-stats{gap:9px}
+    .hstat{padding:14px 12px 13px;border-radius:15px}
+    .hstat .n{font-size:21px}
+    .hstat .t{font-size:11.5px}
+    .motto{gap:12px;padding-top:24px}
+    .motto span{white-space:normal}
     .hero-lead{font-size:15.5px;line-height:1.66}
     .cred-pill{padding:11px 19px;gap:11px;max-width:94vw}
     .cred-pill b{font-size:14px}
@@ -222,13 +260,6 @@
   .stat .t{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--mist-2);margin-top:8px;line-height:1.55}
   html[lang="bn"] .stat .t{letter-spacing:.02em;text-transform:none;font-size:14px}
 
-  /* motto marquee */
-  .marquee{margin-top:6px;background:linear-gradient(90deg,var(--gold),var(--gold-2),var(--gold));color:var(--navy);overflow:hidden;padding:15px 0;transform:rotate(-.6deg) scale(1.02);box-shadow:0 18px 44px rgba(2,6,16,.45);position:relative;z-index:4}
-  .marquee-track{display:flex;width:max-content;animation:scrollX 30s linear infinite}
-  .marquee:hover .marquee-track{animation-play-state:paused}
-  .marquee-track span{font-size:19px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap;padding-right:14px}
-  .marquee-track .dot{color:rgba(4,11,26,.55)}
-  @keyframes scrollX{to{transform:translateX(-50%)}}
 
   /* ---------- Sections ---------- */
   section{padding:104px 0;position:relative;overflow-x:clip}
@@ -570,8 +601,8 @@
 
   :focus-visible{outline:3px solid var(--gold-2);outline-offset:3px;border-radius:6px}
   @media print{
-    .nav,#thread,.to-top,.toast,.marquee,.bottom-nav{display:none!important}
-    .rv,.rv-l,.rv-r,.hero h1 .line>span,.role-pill,.hero-lead,.hero-actions,.hero-proof,.portrait-col{opacity:1!important;transform:none!important;animation:none!important}
+    .nav,#thread,.to-top,.toast,.bottom-nav{display:none!important}
+    .rv,.rv-l,.rv-r,.hero h1 .line>span,.hero-badge,.role-line,.hero-lead,.hero-actions,.hero-stats,.portrait-col{opacity:1!important;transform:none!important;animation:none!important}
     section,.hero{padding-top:36px}
     body{background:#fff;color:#111;padding-bottom:0}
     h1,h2,h3{color:#111}.hero-lead,.sec-head p{color:#333}
@@ -580,7 +611,6 @@
     html{scroll-behavior:auto}
     *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
     .rv,.rv-l,.rv-r{opacity:1;transform:none}
-    .marquee-track{animation:none}
     .cred-pill{animation:none}
   }
 </style>
@@ -621,26 +651,26 @@
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="role-pill" data-en="Hotel GM&nbsp; | &nbsp;System Builder&nbsp; | &nbsp;Razanur Talks" data-bn="হোটেল জিএম&nbsp; | &nbsp;সিস্টেম বিল্ডার&nbsp; | &nbsp;Razanur Talks">Hotel GM&nbsp; | &nbsp;System Builder&nbsp; | &nbsp;Razanur Talks</p>
+          <p class="hero-badge"><span class="star" aria-hidden="true">★</span><span data-en="General Manager · Mughal Darbar Heritage Hotel &amp; Resort" data-bn="জেনারেল ম্যানেজার · মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্ট">General Manager · Mughal Darbar Heritage Hotel &amp; Resort</span></p>
+          <p class="role-line"><b data-en="General Manager" data-bn="জেনারেল ম্যানেজার">General Manager</b><span class="sep" aria-hidden="true">|</span><b data-en="Systems Builder" data-bn="সিস্টেম বিল্ডার">Systems Builder</b><span class="sep" aria-hidden="true">|</span><b data-en="Speaker" data-bn="বক্তা">Speaker</b></p>
           <h1>
-            <span class="line"><span data-en="Leading people." data-bn="মানুষকে নেতৃত্ব দিই।">Leading people.</span></span>
-            <span class="line"><span><span data-en="Building systems that" data-bn="সিস্টেম বানাই, যা সত্যিই">Building systems that</span> <span class="gold-i" data-en="work." data-bn="কাজ করে।">work.</span></span></span>
+            <span class="line"><span data-en="I lead people." data-bn="মানুষকে নেতৃত্ব দিই।">I lead people.</span></span>
+            <span class="line"><span data-en="I build systems." data-bn="সিস্টেম বানাই।">I build systems.</span></span>
+            <span class="line"><span class="gold-i" data-en="I help businesses grow." data-bn="ব্যবসা বাড়াতে সাহায্য করি।">I help businesses grow.</span></span>
           </h1>
           <p class="hero-lead">
             <span data-en="I am" data-bn="আমি">I am</span>
-            <strong data-en="Razanur Ullah" data-bn="রেজানুর উল্লাহ">Razanur Ullah</strong><span data-en=" — General Manager at" data-bn=" — রংপুরের"> — General Manager at</span>
-            <strong class="gold-strong" data-en="Mughal Darbar Heritage Hotel &amp; Resort, Rangpur." data-bn="মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্টের জেনারেল ম্যানেজার।">Mughal Darbar Heritage Hotel &amp; Resort, Rangpur.</strong>
-            <span data-en="I build simple digital systems for small businesses and hotels, and share motivational talks on" data-bn="ছোট ব্যবসা ও হোটেলের জন্য সহজ ডিজিটাল সিস্টেম বানাই, আর অনুপ্রেরণামূলক কথা বলি">I build simple digital systems for small businesses and hotels, and share motivational talks on</span>
+            <strong data-en="Razanur Ullah" data-bn="রেজানুর উল্লাহ">Razanur Ullah</strong><span data-en=" — running a heritage hotel in Rangpur, building simple apps and systems for hotels and small businesses, and speaking to a growing community on" data-bn=" — রংপুরে হেরিটেজ হোটেল চালাই, হোটেল ও ছোট ব্যবসার জন্য সহজ অ্যাপ ও সিস্টেম বানাই, আর কথা বলি"> — running a heritage hotel in Rangpur, building simple apps and systems for hotels and small businesses, and speaking to a growing community on</span>
             <strong>Razanur Talks</strong><span data-en="." data-bn="-এ।">.</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-gold" href="#contact"><span data-en="Work With Razanur" data-bn="রেজানুরের সঙ্গে কাজ করুন">Work With Razanur</span><span aria-hidden="true">→</span></a>
-            <a class="btn btn-dark" href="#ventures"><span data-en="Explore My Apps" data-bn="আমার অ্যাপস দেখুন">Explore My Apps</span><span aria-hidden="true">↗</span></a>
+            <a class="btn btn-gold" href="https://hisab.razanurullah.com/" target="_blank" rel="noopener"><span data-en="Try Money Management Free" data-bn="Money Management ফ্রি ট্রাই করুন">Try Money Management Free</span><span aria-hidden="true">→</span></a>
+            <a class="btn btn-wa" href="https://wa.me/8801737845239" target="_blank" rel="noopener"><span data-en="WhatsApp Razanur" data-bn="WhatsApp-এ মেসেজ করুন">WhatsApp Razanur</span><span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-proof">
-            <span class="proof-item"><span><strong data-en="13,700+" data-bn="১৩,৭০০+">13,700+</strong> <span data-en="followers on Razanur Talks" data-bn="Razanur Talks-এর ফলোয়ার">followers on Razanur Talks</span></span></span>
-            <span class="proof-item"><span data-en="GM at Mughal Darbar since Feb 2026" data-bn="ফেব্রুয়ারি ২০২৬ থেকে মুঘল দরবারের জিএম">GM at Mughal Darbar since Feb 2026</span></span>
-            <span class="proof-item"><span data-en="Leading teams since 2015" data-bn="২০১৫ থেকে টিমে নেতৃত্ব">Leading teams since 2015</span></span>
+          <div class="hero-stats">
+            <div class="hstat"><div class="n" data-en="13,700+" data-bn="১৩,৭০০+">13,700+</div><div class="t" data-en="Community on Razanur Talks" data-bn="Razanur Talks কমিউনিটি">Community on Razanur Talks</div></div>
+            <div class="hstat"><div class="n" data-en="5" data-bn="৫">5</div><div class="t" data-en="Live apps &amp; systems with guides and videos" data-bn="গাইড ও ভিডিওসহ লাইভ অ্যাপ ও সিস্টেম">Live apps &amp; systems with guides and videos</div></div>
+            <div class="hstat"><div class="n" data-en="GM" data-bn="জিএম">GM</div><div class="t" data-en="Heritage hotel &amp; resort, Rangpur — since Feb 2026" data-bn="রংপুরের হেরিটেজ হোটেল অ্যান্ড রিসোর্ট — ফেব্রুয়ারি ২০২৬ থেকে">Heritage hotel &amp; resort, Rangpur — since Feb 2026</div></div>
           </div>
         </div>
         <div class="portrait-col">
@@ -663,11 +693,8 @@
     </div>
   </div>
 
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track" id="marqueeTrack">
-      <span>Learn <i class="dot">◆</i> Grow <i class="dot">◆</i> Lead <i class="dot">◆</i> Razanur Talks <i class="dot">◆</i> Learn <i class="dot">◆</i> Grow <i class="dot">◆</i> Lead <i class="dot">◆</i> Razanur Talks <i class="dot">◆</i>&nbsp;</span>
-    </div>
-  </div>
+
+  <div class="motto" aria-label="Learn, Grow, Lead"><span>Learn<i class="diamond" aria-hidden="true">◆</i>Grow<i class="diamond" aria-hidden="true">◆</i>Lead</span></div>
 
   <!-- ABOUT -->
   <section id="about">
@@ -1533,10 +1560,6 @@
       setTimeout(function(){ card.style.transition = ''; }, 720);
     });
   }
-
-  /* ===== Marquee: duplicate for seamless loop ===== */
-  var track = document.getElementById('marqueeTrack');
-  if (track) track.innerHTML += track.innerHTML;
 
   /* ===== Copy email ===== */
   var toast = document.getElementById('toast');
