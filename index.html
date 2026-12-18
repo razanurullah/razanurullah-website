@@ -162,10 +162,10 @@
   .hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:
     radial-gradient(560px 380px at 18% 8%,rgba(230,200,119,.14),transparent 62%),
     radial-gradient(700px 520px at 86% 42%,rgba(201,162,75,.20),transparent 64%)}
-  .hero-badge{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;max-width:100%;font-size:clamp(9px,2.6vw,12.5px);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-3);background:linear-gradient(120deg,rgba(201,162,75,.20),rgba(201,162,75,.07));border:1px solid rgba(230,200,119,.55);border-radius:999px;padding:9px 16px;box-shadow:0 14px 36px rgba(2,6,16,.4),inset 0 1px 0 rgba(255,255,255,.14);animation:fadeUp .9s var(--ease) both}
+  .hero-badge{display:flex;align-items:center;justify-content:center;gap:8px;white-space:normal;text-align:center;line-height:1.45;box-sizing:border-box;width:fit-content;max-width:100%;overflow-wrap:break-word;font-size:clamp(9px,2.6vw,12.5px);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-3);background:linear-gradient(120deg,rgba(201,162,75,.20),rgba(201,162,75,.07));border:1px solid rgba(230,200,119,.55);border-radius:999px;padding:9px 16px;box-shadow:0 14px 36px rgba(2,6,16,.4),inset 0 1px 0 rgba(255,255,255,.14);animation:fadeUp .9s var(--ease) both}
   html[lang="bn"] .hero-badge{letter-spacing:.01em;text-transform:none;font-size:clamp(10px,3vw,14.5px)}
-  .hero-badge .star{color:var(--gold-2);font-size:14px;line-height:1}
-  .role-line{margin-top:14px;white-space:nowrap;font-size:clamp(9.5px,2.8vw,13px);font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mist);animation:fadeUp .9s .12s var(--ease) both}
+  .hero-badge .star{color:var(--gold-2);font-size:14px;line-height:1;flex:none}.hero-badge>span:last-child{min-width:0}
+  .role-line{margin-top:14px;white-space:normal;max-width:100%;box-sizing:border-box;overflow-wrap:break-word;font-size:clamp(9.5px,2.8vw,13px);font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mist);animation:fadeUp .9s .12s var(--ease) both}
   .role-line b{color:#fff;font-weight:800}
   .role-line .sep{color:var(--gold);margin:0 6px;letter-spacing:0}
   html[lang="bn"] .role-line{letter-spacing:.02em;text-transform:none;font-size:clamp(10.5px,3.2vw,15px)}
@@ -227,9 +227,9 @@
   }
   @media (max-width:560px){
     .hero{padding-top:88px}
-    .hero-badge{font-size:clamp(8.5px,2.55vw,10.5px);letter-spacing:.03em;padding:8px 10px;max-width:100%;text-align:center;margin-top:32px}
-    html[lang="bn"] .hero-badge{font-size:clamp(9.5px,2.9vw,13px);letter-spacing:0}
-    .role-line{font-size:clamp(8.5px,2.7vw,10.5px);letter-spacing:.10em;line-height:1.4}
+    .hero-badge{font-size:10.5px;letter-spacing:.04em;padding:9px 14px;width:100%;max-width:calc(100vw - 40px);border-radius:22px;text-align:center;margin-top:32px}
+    html[lang="bn"] .hero-badge{font-size:12.5px;letter-spacing:0}
+    .role-line{font-size:10.5px;letter-spacing:.12em;line-height:1.6;text-align:center;padding:0 4px}
     html[lang="bn"] .role-line{font-size:clamp(10px,3.2vw,13.5px);letter-spacing:.01em}
     .hero h1{font-size:36px}
     .hero-stats{gap:9px}
@@ -354,6 +354,7 @@
   .step span{font-size:14.5px;color:var(--mist);line-height:1.6}
 
   /* venture cards */
+  #posCard{margin-top:22px}
   .venture-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
   @media (max-width:880px){ .venture-grid{grid-template-columns:1fr} }
   .venture{background:linear-gradient(170deg,var(--card-2),var(--card));border:1px solid var(--line-soft);border-radius:26px;overflow:hidden;transition:transform .4s var(--ease),border-color .4s,box-shadow .4s;display:flex;flex-direction:column}
@@ -865,34 +866,6 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
         </aside>
       </article>
 
-      <p class="order-head rv" data-en="How to order — 3 simple steps" data-bn="অর্ডার করবেন যেভাবে — সহজ ৩ ধাপ">How to order — 3 simple steps</p>
-      <div class="steps">
-        <div class="step rv"><span class="no" data-en="1" data-bn="১">1</span><div><b data-en="Order on WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order on WhatsApp</b><span data-en="Tap the green button above and tell Razanur you want Money Management. Your 7-day free trial starts from there — no payment needed first." data-bn="উপরের সবুজ বাটনে চাপ দিয়ে জানান আপনি Money Management নিতে চান। সেখান থেকেই ৭ দিনের ফ্রি ট্রায়াল শুরু — আগে কোনো পেমেন্ট লাগবে না।">Tap the green button above and tell Razanur you want Money Management. Your 7-day free trial starts from there — no payment needed first.</span></div></div>
-        <div class="step rv d1"><span class="no" data-en="2" data-bn="২">2</span><div><b data-en="Send Money by bKash / Nagad" data-bn="বিকাশ / নগদে সেন্ড মানি">Send Money by bKash / Nagad</b><span data-en="Liked the trial? Send Money ৳99/month or ৳999/year by bKash or Nagad to 01737845239 (personal number)." data-bn="ট্রায়াল ভালো লাগলে বিকাশ বা নগদে 01737845239 (পার্সোনাল নম্বর)-এ সেন্ড মানি করুন — মাসে ৳৯৯ অথবা বছরে ৳৯৯৯।">Liked the trial? Send Money ৳99/month or ৳999/year by bKash or Nagad to 01737845239 (personal number).</span></div></div>
-        <div class="step rv d2"><span class="no" data-en="3" data-bn="৩">3</span><div><b data-en="Activation" data-bn="অ্যাক্টিভেশন">Activation</b><span data-en="Send the Transaction ID on WhatsApp and your paid plan is activated on your same account — your trial entries stay exactly as they are." data-bn="ট্রানজেকশন আইডি WhatsApp-এ পাঠালেই আপনার একই অ্যাকাউন্টে পেইড প্ল্যান চালু হয়ে যাবে — ট্রায়ালের এন্ট্রিগুলো যেমন ছিল তেমনই থাকবে।">Send the Transaction ID on WhatsApp and your paid plan is activated on your same account — your trial entries stay exactly as they are.</span></div></div>
-      </div>
-
-      <div class="faq rv">
-        <h3 data-en="Common questions" data-bn="সাধারণ প্রশ্ন">Common questions</h3>
-        <div class="faq-grid">
-          <details class="faq-item">
-            <summary><span data-en="Is the 7-day trial really free?" data-bn="৭ দিনের ট্রায়াল কি সত্যিই ফ্রি?">Is the 7-day trial really free?</span></summary>
-            <p data-en="Yes — use the app for 7 days with no payment at all. Pay only if it suits you: ৳99/month or ৳999/year." data-bn="হ্যাঁ — কোনো পেমেন্ট ছাড়াই ৭ দিন অ্যাপটা ব্যবহার করুন। ভালো লাগলেই পেমেন্ট: মাসে ৳৯৯ অথবা বছরে ৳৯৯৯।">Yes — use the app for 7 days with no payment at all. Pay only if it suits you: ৳99/month or ৳999/year.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="How do I pay?" data-bn="পেমেন্ট করব কীভাবে?">How do I pay?</span></summary>
-            <p data-en="Order on WhatsApp first, then Send Money by bKash or Nagad to 01737845239 (personal). Send the Transaction ID on WhatsApp and your plan is activated." data-bn="আগে WhatsApp-এ অর্ডার করুন, তারপর বিকাশ বা নগদে 01737845239 (পার্সোনাল) নম্বরে সেন্ড মানি করুন। ট্রানজেকশন আইডি WhatsApp-এ পাঠালেই আপনার প্ল্যান চালু হয়ে যাবে।">Order on WhatsApp first, then Send Money by bKash or Nagad to 01737845239 (personal). Send the Transaction ID on WhatsApp and your plan is activated.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="Is my account data safe?" data-bn="আমার হিসাবের ডেটা কি নিরাপদ?">Is my account data safe?</span></summary>
-            <p data-en="Your entries stay in your own account, and your personal data is never sold. Only you log in with your own account to see your accounts." data-bn="আপনার এন্ট্রি আপনার নিজের অ্যাকাউন্টেই থাকে, আর আপনার ব্যক্তিগত ডেটা কখনো বিক্রি করা হয় না। নিজের অ্যাকাউন্টে লগইন করেই শুধু আপনি আপনার হিসাব দেখতে পাবেন।">Your entries stay in your own account, and your personal data is never sold. Only you log in with your own account to see your accounts.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="Can I cancel anytime?" data-bn="যেকোনো সময় বন্ধ করা যাবে?">Can I cancel anytime?</span></summary>
-            <p data-en="Yes — simply do not renew. Before you stop, export your data (Export JSON) so your records stay with you." data-bn="হ্যাঁ — শুধু রিনিউ না করলেই হবে। বন্ধ করার আগে আপনার ডেটা এক্সপোর্ট (Export JSON) করে নিন, যাতে হিসাব আপনার কাছেই থাকে।">Yes — simply do not renew. Before you stop, export your data (Export JSON) so your records stay with you.</p>
-          </details>
-        </div>
-      </div>
 
       <article class="app-feature rv" id="posCard">
         <div class="app-main">
@@ -948,34 +921,6 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
         </aside>
       </article>
 
-      <p class="order-head rv" data-en="How to order Restaurant POS — 3 simple steps" data-bn="Restaurant POS অর্ডার করবেন যেভাবে — সহজ ৩ ধাপ">How to order Restaurant POS — 3 simple steps</p>
-      <div class="steps">
-        <div class="step rv"><span class="no" data-en="1" data-bn="১">1</span><div><b data-en="Order on WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order on WhatsApp</b><span data-en="Tap the green button above. We set up your restaurant’s menu with you and your 7-day free trial starts — no payment needed first." data-bn="উপরের সবুজ বাটনে চাপ দিন। আপনার রেস্টুরেন্টের মেনু আমরা একসঙ্গে সেটআপ করে দেব, আর ৭ দিনের ফ্রি ট্রায়াল শুরু হবে — আগে কোনো পেমেন্ট লাগবে না।">Tap the green button above. We set up your restaurant’s menu with you and your 7-day free trial starts — no payment needed first.</span></div></div>
-        <div class="step rv d1"><span class="no" data-en="2" data-bn="২">2</span><div><b data-en="Send Money by bKash / Nagad" data-bn="বিকাশ / নগদে সেন্ড মানি">Send Money by bKash / Nagad</b><span data-en="Liked the trial? Send Money ৳999/month or ৳9,999/year by bKash or Nagad to 01737845239 (personal number)." data-bn="ট্রায়াল ভালো লাগলে বিকাশ বা নগদে 01737845239 (পার্সোনাল নম্বর)-এ সেন্ড মানি করুন — মাসে ৳৯৯৯ অথবা বছরে ৳৯,৯৯৯।">Liked the trial? Send Money ৳999/month or ৳9,999/year by bKash or Nagad to 01737845239 (personal number).</span></div></div>
-        <div class="step rv d2"><span class="no" data-en="3" data-bn="৩">3</span><div><b data-en="Activation" data-bn="অ্যাক্টিভেশন">Activation</b><span data-en="Send the Transaction ID on WhatsApp and your paid plan is activated on your same account — your menu and trial orders stay exactly as they are." data-bn="ট্রানজেকশন আইডি WhatsApp-এ পাঠালেই আপনার একই অ্যাকাউন্টে পেইড প্ল্যান চালু হয়ে যাবে — মেনু আর ট্রায়ালের অর্ডার যেমন ছিল তেমনই থাকবে।">Send the Transaction ID on WhatsApp and your paid plan is activated on your same account — your menu and trial orders stay exactly as they are.</span></div></div>
-      </div>
-
-      <div class="faq rv">
-        <h3 data-en="Restaurant POS — common questions" data-bn="Restaurant POS — সাধারণ প্রশ্ন">Restaurant POS — common questions</h3>
-        <div class="faq-grid">
-          <details class="faq-item">
-            <summary><span data-en="Is the 7-day trial really free?" data-bn="৭ দিনের ট্রায়াল কি সত্যিই ফ্রি?">Is the 7-day trial really free?</span></summary>
-            <p data-en="Yes — order on WhatsApp, we help set up your menu, and you use it for 7 days with no payment. Pay only if it suits your restaurant: ৳999/month or ৳9,999/year." data-bn="হ্যাঁ — WhatsApp-এ অর্ডার করুন, মেনু সেটআপে আমরা সাহায্য করব, আর কোনো পেমেন্ট ছাড়াই ৭ দিন ব্যবহার করুন। রেস্টুরেন্টে মানালেই পেমেন্ট: মাসে ৳৯৯৯ অথবা বছরে ৳৯,৯৯৯।">Yes — order on WhatsApp, we help set up your menu, and you use it for 7 days with no payment. Pay only if it suits your restaurant: ৳999/month or ৳9,999/year.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="What printer do I need?" data-bn="কোন প্রিন্টার লাগবে?">What printer do I need?</span></summary>
-            <p data-en="Any thermal printer — 58mm or 80mm — connected to your counter computer, plus A4 printing with your logo. Print directly from the bill screen." data-bn="যেকোনো থার্মাল প্রিন্টার — 58mm বা 80mm — কাউন্টারের কম্পিউটারে লাগানো থাকলেই হবে, সঙ্গে লোগোসহ A4 প্রিন্টও আছে। বিলের স্ক্রিন থেকেই সরাসরি প্রিন্ট করুন।">Any thermal printer — 58mm or 80mm — connected to your counter computer, plus A4 printing with your logo. Print directly from the bill screen.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="Can my cashier see sales reports?" data-bn="ক্যাশিয়ার কি বিক্রির রিপোর্ট দেখতে পারবে?">Can my cashier see sales reports?</span></summary>
-            <p data-en="No. The cashier login can only take orders and print. Menu prices, reports and order deletion stay with the GM/owner login." data-bn="না। ক্যাশিয়ার লগইনে শুধু অর্ডার নেওয়া আর প্রিন্ট করা যায়। মেনুর দাম, রিপোর্ট আর অর্ডার মোছা থাকে GM/মালিকের লগইনেই।">No. The cashier login can only take orders and print. Menu prices, reports and order deletion stay with the GM/owner login.</p>
-          </details>
-          <details class="faq-item">
-            <summary><span data-en="How do I pay?" data-bn="পেমেন্ট করব কীভাবে?">How do I pay?</span></summary>
-            <p data-en="Order on WhatsApp first, then Send Money by bKash or Nagad to 01737845239 (personal). Send the Transaction ID on WhatsApp and your plan is activated." data-bn="আগে WhatsApp-এ অর্ডার করুন, তারপর বিকাশ বা নগদে 01737845239 (পার্সোনাল) নম্বরে সেন্ড মানি করুন। ট্রানজেকশন আইডি WhatsApp-এ পাঠালেই আপনার প্ল্যান চালু হয়ে যাবে।">Order on WhatsApp first, then Send Money by bKash or Nagad to 01737845239 (personal). Send the Transaction ID on WhatsApp and your plan is activated.</p>
-          </details>
-        </div>
-      </div>
 
       <div class="venture-grid">
         <article class="venture rv">
