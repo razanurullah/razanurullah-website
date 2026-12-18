@@ -53,6 +53,60 @@
     "name": "Razanur Ullah",
     "url": "https://www.razanurullah.com/"
    }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is it one sheet, or many tabs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "One clean monthly sheet. You change the month and year with the selector instead of jumping between tabs, and each month's entries are saved separately."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do P, A, L, H and O mean?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "P = present, A = absent, L = leave, H = half day, O = off day. One letter per person per day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is the attendance percentage calculated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Attendance % = (P + H × 0.5) ÷ (month days − Off days). Example: in a 30-day month with 4 off days, 24 present and 2 half days gives (24 + 1) ÷ 26 = 96.2%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who can maintain it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A manager or storekeeper can maintain it in minutes a day. It is made for hotels, restaurants, shops and small offices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the price, and what does setup include?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Price is on discussion, as a custom setup for your business. Setup includes a structure documentation PDF, and accounts are kept in the owner's name. Ask on WhatsApp: 01737845239."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I ask a question or get help?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Message on WhatsApp: 01737845239. Tell us about your business and what you need — you will get a reply with the next steps."
+     }
+    }
+   ]
   }
  ]
 }
@@ -150,17 +204,35 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
   </section>
 
   <section id="pricing">
-    <h2><span data-en="Pricing" data-bn="মূল্য">Pricing</span></h2>
+    <h2><span data-en="Pricing &amp; setup" data-bn="মূল্য ও সেটআপ">Pricing &amp; setup</span></h2>
     <p class="sub" data-en="Custom setup for your business, with structure documentation included." data-bn="আপনার ব্যবসার জন্য কাস্টম সেটআপ, স্ট্রাকচার ডকুমেন্টেশনসহ।">Custom setup for your business, with structure documentation included.</p>
     <div class="price-panel">
       <p class="price"><span data-en="Price on discussion" data-bn="আলোচনা সাপেক্ষে মূল্য">Price on discussion</span> <small data-en="custom setup" data-bn="কাস্টম সেটআপ">custom setup</small></p>
       <p data-en="Setup includes a structure documentation PDF, and accounts are kept in the owner's name — so the system stays yours." data-bn="সেটআপে থাকে স্ট্রাকচার ডকুমেন্টেশন PDF, আর অ্যাকাউন্ট থাকে মালিকের নামে — তাই সিস্টেমটি আপনারই থাকে।">Setup includes a structure documentation PDF, and accounts are kept in the owner's name — so the system stays yours.</p>
+      <ol class="order-steps">
+        <li data-en="Message on WhatsApp: 01737845239" data-bn="হোয়াটসঅ্যাপে মেসেজ করুন: 01737845239">Message on WhatsApp: 01737845239</li>
+        <li data-en="Tell us about your business and team size." data-bn="আপনার ব্যবসা ও টিমের আকার সম্পর্কে জানান।">Tell us about your business and team size.</li>
+        <li data-en="We discuss the setup and price, then prepare it for you." data-bn="সেটআপ ও মূল্য নিয়ে আলোচনার পর আপনার জন্য তৈরি করে দেওয়া হবে।">We discuss the setup and price, then prepare it for you.</li>
+      </ol>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/8801737845239?text=Hello%2C%20I%20want%20to%20know%20about%20the%20Staff%20Attendance%20setup%20for%20my%20business." target="_blank" rel="noopener" data-en="WhatsApp 01737845239" data-bn="হোয়াটসঅ্যাপ 01737845239">WhatsApp 01737845239</a>
         <a class="btn btn-gold" href="../assets/guides/staff-attendance-guide.pdf" download data-en="Download Guide (PDF)" data-bn="গাইড ডাউনলোড করুন (PDF)">Download Guide (PDF)</a>
       </div>
     </div>
   </section>
+
+  <section id="faq">
+    <h2><span data-en="Questions" data-bn="প্রশ্নোত্তর">Questions</span></h2>
+    <details><summary data-en="Is it one sheet, or many tabs?" data-bn="একটি শিট, নাকি অনেকগুলো ট্যাব?">Is it one sheet, or many tabs?</summary><p data-en="One clean monthly sheet. You change the month and year with the selector instead of jumping between tabs, and each month's entries are saved separately." data-bn="একটি পরিষ্কার মাসিক শিট। ট্যাবে ট্যাবে ঘোরার বদলে সিলেক্টর দিয়ে মাস ও বছর বদলান, আর প্রতিটি মাসের এন্ট্রি আলাদাভাবে সেভ থাকে।">One clean monthly sheet. You change the month and year with the selector instead of jumping between tabs, and each month's entries are saved separately.</p></details>
+    <details><summary data-en="What do P, A, L, H and O mean?" data-bn="P, A, L, H ও O মানে কী?">What do P, A, L, H and O mean?</summary><p data-en="P = present, A = absent, L = leave, H = half day, O = off day. One letter per person per day." data-bn="P = উপস্থিত, A = অনুপস্থিত, L = ছুটি, H = অর্ধদিন, O = অফ ডে। প্রতিদিন প্রতিজনের জন্য একটি অক্ষর।">P = present, A = absent, L = leave, H = half day, O = off day. One letter per person per day.</p></details>
+    <details><summary data-en="How is the attendance percentage calculated?" data-bn="হাজিরার শতাংশ কীভাবে হিসাব হয়?">How is the attendance percentage calculated?</summary><p data-en="Attendance % = (P + H × 0.5) ÷ (month days − Off days). Example: in a 30-day month with 4 off days, 24 present and 2 half days gives (24 + 1) ÷ 26 = 96.2%." data-bn="হাজিরা % = (P + H × 0.5) ÷ (মাসের দিন − অফ ডে)। উদাহরণ: 30 দিনের মাসে 4টি অফ ডে, 24 দিন উপস্থিত ও 2টি অর্ধদিন হলে (24 + 1) ÷ 26 = 96.2%।">Attendance % = (P + H × 0.5) ÷ (month days − Off days). Example: in a 30-day month with 4 off days, 24 present and 2 half days gives (24 + 1) ÷ 26 = 96.2%.</p></details>
+    <details><summary data-en="Who can maintain it?" data-bn="কে এটি চালাতে পারবেন?">Who can maintain it?</summary><p data-en="A manager or storekeeper can maintain it in minutes a day. It is made for hotels, restaurants, shops and small offices." data-bn="ম্যানেজার বা স্টোরকিপার দিনে কয়েক মিনিটেই এটি চালাতে পারেন। এটি হোটেল, রেস্টুরেন্ট, দোকান ও ছোট অফিসের জন্য তৈরি।">A manager or storekeeper can maintain it in minutes a day. It is made for hotels, restaurants, shops and small offices.</p></details>
+    <details><summary data-en="What is the price, and what does setup include?" data-bn="মূল্য কত, আর সেটআপে কী থাকে?">What is the price, and what does setup include?</summary><p data-en="Price is on discussion, as a custom setup for your business. Setup includes a structure documentation PDF, and accounts are kept in the owner's name. Ask on WhatsApp: 01737845239." data-bn="মূল্য আলোচনা সাপেক্ষে, আপনার ব্যবসার জন্য কাস্টম সেটআপ হিসেবে। সেটআপে থাকে স্ট্রাকচার ডকুমেন্টেশন PDF, আর অ্যাকাউন্ট থাকে মালিকের নামে। হোয়াটসঅ্যাপে জিজ্ঞাসা করুন: 01737845239।">Price is on discussion, as a custom setup for your business. Setup includes a structure documentation PDF, and accounts are kept in the owner's name. Ask on WhatsApp: 01737845239.</p></details>
+  </section>
+    <details>
+      <summary data-en="How do I ask a question or get help?" data-bn="প্রশ্ন থাকলে বা সাহায্য লাগলে কীভাবে যোগাযোগ করব?">How do I ask a question or get help?</summary>
+      <p data-en="Message on WhatsApp: 01737845239. Tell us about your business and what you need — you will get a reply with the next steps." data-bn="হোয়াটসঅ্যাপে মেসেজ করুন: 01737845239। আপনার ব্যবসা ও প্রয়োজন জানান — পরবর্তী ধাপসহ উত্তর পেয়ে যাবেন।">Message on WhatsApp: 01737845239. Tell us about your business and what you need — you will get a reply with the next steps.</p>
+    </details>
 </main>
 
 <footer>
