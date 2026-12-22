@@ -319,7 +319,23 @@
   .check-list li{position:relative;padding-left:32px;color:var(--mist);font-size:15.5px;line-height:1.5;transition:transform .3s var(--ease),color .3s}
   .check-list li:hover{transform:translateX(4px);color:#fff}
   .check-list li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);font-size:12.5px;font-weight:800;display:grid;place-items:center}
-  .app-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .app-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .app-feature{margin-top:22px}
+  .app-main{padding:30px 34px 28px}
+  @media (max-width:560px){ .app-main{padding:24px 20px} .app-actions .btn{flex:1 1 auto;text-align:center;justify-content:center} }
+  .app-main h3{font-size:clamp(26px,3.2vw,34px)}
+  .app-main .for{font-size:15.5px;margin-top:8px}
+  .app-cat{margin-top:14px}
+  .check-list{margin-top:16px;gap:9px 22px}
+  .check-list li{font-size:14.5px;padding-left:28px}
+  .price-panel{padding:28px 30px}
+  @media (max-width:560px){ .price-panel{padding:24px 20px} }
+  .price-row{padding:11px 4px}
+  .price-row .amt{font-size:30px}
+  .price-note{margin-top:12px;font-size:13.5px}
+  .demo-note{margin-top:12px;font-size:13.5px;color:var(--gold-3);font-weight:600}
+  .app-slogan{margin-top:6px;font-size:clamp(17px,2vw,20px);font-weight:700;color:var(--gold-2);line-height:1.45}
+  .bk-logo{width:96px;height:96px;border-radius:22px;margin:16px auto 2px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.45)}
   .price-panel{position:relative;background:radial-gradient(420px 300px at 110% -10%,rgba(201,162,75,.32),transparent 60%),linear-gradient(165deg,var(--navy-3),var(--navy));padding:42px 38px;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-left:1px solid var(--line-soft)}
   @media (max-width:880px){ .price-panel{border-left:none;border-top:1px solid var(--line-soft)} }
   @media (max-width:560px){ .price-panel{padding:32px 24px} }
@@ -726,7 +742,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
           </div>
           <div class="hero-stats">
             <div class="hstat"><div class="n" data-en="13,700+" data-bn="১৩,৭০০+">13,700+</div><div class="t" data-en="Community on Razanur Talks" data-bn="Razanur Talks কমিউনিটি">Community on Razanur Talks</div></div>
-            <div class="hstat"><div class="n" data-en="5" data-bn="৫">5</div><div class="t" data-en="Live apps &amp; systems with guides and videos" data-bn="গাইড ও ভিডিওসহ লাইভ অ্যাপ ও সিস্টেম">Live apps &amp; systems with guides and videos</div></div>
+            <div class="hstat"><div class="n" data-en="7" data-bn="৭">7</div><div class="t" data-en="Live apps &amp; systems with guides and videos" data-bn="গাইড ও ভিডিওসহ লাইভ অ্যাপ ও সিস্টেম">Live apps &amp; systems with guides and videos</div></div>
             <div class="hstat"><div class="n" data-en="GM" data-bn="জিএম">GM</div><div class="t" data-en="Heritage hotel &amp; resort, Rangpur — since Feb 2026" data-bn="রংপুরের হেরিটেজ হোটেল অ্যান্ড রিসোর্ট — ফেব্রুয়ারি ২০২৬ থেকে">Heritage hotel &amp; resort, Rangpur — since Feb 2026</div></div>
           </div>
         </div>
@@ -811,7 +827,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
       <div class="sec-head rv">
         <p class="kicker" data-en="Ventures" data-bn="উদ্যোগ">Ventures</p>
         <h2><span data-en="Systems &amp; platforms built" data-bn="বাস্তব কাজ থেকে বানানো">Systems &amp; platforms built</span> <span class="gold-i" data-en="from real work." data-bn="সিস্টেম ও প্ল্যাটফর্ম।">from real work.</span></h2>
-        <p data-en="Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management and Restaurant POS are live now." data-bn="প্রতিটা উদ্যোগই রেজানুরের নিজের কাজ থেকে বানানো — হিসাব, কাজ আর ব্যবস্থাপনা সহজ করার জন্য। Money Management আর Restaurant POS এখন লাইভ।">Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management and Restaurant POS are live now.</p>
+        <p data-en="Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management, Restaurant POS and BizKarbar are live now." data-bn="প্রতিটা উদ্যোগই রেজানুরের নিজের কাজ থেকে বানানো — হিসাব, কাজ আর ব্যবস্থাপনা সহজ করার জন্য। Money Management, Restaurant POS আর বিজকারবার এখন লাইভ।">Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management and Restaurant POS are live now.</p>
       </div>
 
       <article class="app-feature rv" id="appCard">
@@ -819,20 +835,19 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
           <span class="live-badge" data-en="Live now — ready to use" data-bn="লাইভ আছে — এখনই ব্যবহার করা যাবে">Live now — ready to use</span>
           <p class="app-cat" data-en="Personal Finance App" data-bn="ব্যক্তিগত হিসাবের অ্যাপ">Personal Finance App</p>
           <h3>Money Management</h3>
-          <p class="for" data-en="Who it is for: anyone who wants personal or small-business accounts organised on their phone — income, expenses, budget and loans in one place, without the notebook hassle." data-bn="কার জন্য: যারা মোবাইলেই নিজের বা ছোট ব্যবসার হিসাব গুছিয়ে রাখতে চান — আয়, খরচ, বাজেট আর ধার-দেনা এক জায়গায়, খাতা-কলমের ঝামেলা ছাড়াই।">Who it is for: anyone who wants personal or small-business accounts organised on their phone — income, expenses, budget and loans in one place, without the notebook hassle.</p>
+          <p class="for" data-en="Personal &amp; small-business accounts on your phone — income, expenses, budget and loans in one place." data-bn="মোবাইলেই ব্যক্তিগত ও ছোট ব্যবসার হিসাব — আয়, খরচ, বাজেট আর ধার-দেনা এক জায়গায়।">Personal &amp; small-business accounts on your phone — income, expenses, budget and loans in one place.</p>
           <ul class="check-list">
             <li data-en="Daily income &amp; expense tracking" data-bn="প্রতিদিনের আয় ও খরচের হিসাব">Daily income &amp; expense tracking</li>
             <li data-en="Monthly budget by category" data-bn="খাত অনুযায়ী মাসিক বাজেট">Monthly budget by category</li>
             <li data-en="Full loan &amp; receivable records" data-bn="ধার দেওয়া-নেওয়ার পূর্ণ হিসাব">Full loan &amp; receivable records</li>
-            <li data-en="Separate savings funds" data-bn="সঞ্চয়ের আলাদা ফান্ড">Separate savings funds</li>
             <li data-en="Runs easily on mobile, data syncs" data-bn="মোবাইলে সহজে চলে, ডেটা সিঙ্ক হয়">Runs easily on mobile, data syncs</li>
-            <li data-en="Your own account, your own data" data-bn="নিজের অ্যাকাউন্ট, নিজের ডেটা">Your own account, your own data</li>
           </ul>
           <div class="app-actions">
             <a class="btn btn-wa" href="https://wa.me/8801737845239?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20Money%20Management%20%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order on WhatsApp</a>
-            <a class="btn btn-dark" href="https://hisab.razanurullah.com/" target="_blank" rel="noopener" data-en="View the App" data-bn="অ্যাপটা দেখুন">View the App</a>
+            <a class="btn btn-dark" href="https://hisab.razanurullah.com" target="_blank" rel="noopener" data-en="Demo" data-bn="ডেমো দেখুন">Demo</a>
             <a class="btn btn-gold" href="apps/money-management.html" data-en="Full details, guide &amp; videos" data-bn="বিস্তারিত, গাইড ও ভিডিও">Full details, guide &amp; videos</a>
           </div>
+<p class="demo-note" data-en="Demo: open your account — after approval, use the 7-day free trial." data-bn="ডেমো: অ্যাকাউন্ট খুলুন — অনুমোদনের পর ৭ দিন ফ্রি ট্রায়াল চালাতে পারবেন।">Demo: open your account — after approval, use the 7-day free trial.</p>
           <p class="trust-line">
             <span data-en="7-day free trial" data-bn="৭ দিন ফ্রি ট্রায়াল">7-day free trial</span>
             <span data-en="bKash/Nagad Send Money: 01737845239" data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239">bKash/Nagad Send Money: 01737845239</span>
@@ -851,18 +866,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
               <span class="per" data-en="per year — save ৳189 vs monthly" data-bn="প্রতি বছরে — মাসিকের তুলনায় ৳১৮৯ সাশ্রয়">per year — save ৳189 vs monthly</span>
             </div>
           </div>
-          <p class="price-note" data-en="Try it free for 7 days first. If it suits you, continue by bKash/Nagad Send Money to 01737845239 (personal) — no obligation." data-bn="আগে ৭ দিন ফ্রি ব্যবহার করে দেখুন। ভালো লাগলে বিকাশ/নগদে 01737845239 (পার্সোনাল) নম্বরে সেন্ড মানি করে চালিয়ে যান — কোনো বাধ্যবাধকতা নেই।">Try it free for 7 days first. If it suits you, continue by bKash/Nagad Send Money to 01737845239 (personal) — no obligation.</p>
-          <div class="phone" id="phone" aria-hidden="true">
-            <div class="notch"></div>
-            <div class="p-label" data-en="Total Money" data-bn="মোট টাকা">Total Money</div>
-            <div class="p-total">Money<br />Management</div>
-            <div class="p-bar"><i></i></div>
-            <div class="p-rows">
-              <div class="p-row"><i style="background:#e6c877"></i><b></b></div>
-              <div class="p-row"><i style="background:#1faa55"></i><b></b></div>
-              <div class="p-row"><i style="background:#7ea6e0"></i><b></b></div>
-            </div>
-          </div>
+          <p class="price-note" data-en="bKash/Nagad Send Money: 01737845239 (personal)." data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239 (পার্সোনাল)।">bKash/Nagad Send Money: 01737845239 (personal).</p>
         </aside>
       </article>
 
@@ -872,22 +876,20 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
           <span class="live-badge" data-en="Live now — ready to use" data-bn="লাইভ আছে — এখনই ব্যবহার করা যাবে">Live now — ready to use</span>
           <p class="app-cat" data-en="Restaurant POS Software" data-bn="রেস্টুরেন্ট POS সফটওয়্যার">Restaurant POS Software</p>
           <h3>Restaurant POS</h3>
-          <p class="for" data-en="Who it is for: restaurant and hotel owners who want fast counter billing — POS-mode order taking, table/VIP/online orders, kitchen view and thermal printing, with the day’s sales report in hand." data-bn="কার জন্য: রেস্টুরেন্ট ও হোটেল মালিকদের জন্য, যারা কাউন্টারে দ্রুত বিল করতে চান — POS মোডে অর্ডার নেওয়া, টেবিল/VIP/অনলাইন অর্ডার, কিচেন ভিউ আর থার্মাল প্রিন্ট, সঙ্গে দিনের বিক্রির রিপোর্ট হাতের কাছে।">Who it is for: restaurant and hotel owners who want fast counter billing — POS-mode order taking, table/VIP/online orders, kitchen view and thermal printing, with the day’s sales report in hand.</p>
+          <p class="for" data-en="Fast counter billing for restaurants &amp; hotels — POS orders, kitchen view, thermal print, daily sales report." data-bn="রেস্টুরেন্ট ও হোটেলের দ্রুত কাউন্টার বিল — POS অর্ডার, কিচেন ভিউ, থার্মাল প্রিন্ট, দিনের বিক্রির রিপোর্ট।">Fast counter billing for restaurants &amp; hotels — POS orders, kitchen view, thermal print, daily sales report.</p>
           <ul class="check-list">
             <li data-en="POS-mode order taking with photos &amp; categories" data-bn="ছবি ও ক্যাটাগরিসহ POS মোডে অর্ডার নেওয়া">POS-mode order taking with photos &amp; categories</li>
-            <li data-en="Table, VIP &amp; online order locations" data-bn="টেবিল, VIP ও অনলাইন অর্ডারের অবস্থান">Table, VIP &amp; online order locations</li>
             <li data-en="Discount, VAT, service &amp; extra charges, due tracking" data-bn="ডিসকাউন্ট, ভ্যাট, সার্ভিস ও অতিরিক্ত চার্জ, বকেয়া হিসাব">Discount, VAT, service &amp; extra charges, due tracking</li>
             <li data-en="Kitchen view for live orders" data-bn="লাইভ অর্ডারের জন্য কিচেন ভিউ">Kitchen view for live orders</li>
             <li data-en="Thermal 58/80mm &amp; A4 print with your logo" data-bn="লোগোসহ থার্মাল 58/80mm ও A4 প্রিন্ট">Thermal 58/80mm &amp; A4 print with your logo</li>
-            <li data-en="Menu with photos, variants &amp; set menus" data-bn="ছবি, ভ্যারিয়েন্ট ও সেট মেনুসহ মেনু">Menu with photos, variants &amp; set menus</li>
             <li data-en="Order &amp; sales reports for the owner" data-bn="মালিকের জন্য অর্ডার ও বিক্রির রিপোর্ট">Order &amp; sales reports for the owner</li>
-            <li data-en="GM + cashier login — cashier: order &amp; print only" data-bn="GM + ক্যাশিয়ার লগইন — ক্যাশিয়ার: শুধু অর্ডার ও প্রিন্ট">GM + cashier login — cashier: order &amp; print only</li>
-            <li data-en="Same data on counter computer &amp; your phone" data-bn="কাউন্টারের কম্পিউটার ও আপনার মোবাইলে একই ডেটা">Same data on counter computer &amp; your phone</li>
           </ul>
           <div class="app-actions">
             <a class="btn btn-wa" href="https://wa.me/8801737845239?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20Restaurant%20POS%20%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order on WhatsApp</a>
+            <a class="btn btn-dark" href="https://pos.razanurullah.com" target="_blank" rel="noopener" data-en="Demo" data-bn="ডেমো দেখুন">Demo</a>
             <a class="btn btn-gold" href="apps/restaurant-pos.html" data-en="Full details, guide &amp; videos" data-bn="বিস্তারিত, গাইড ও ভিডিও">Full details, guide &amp; videos</a>
           </div>
+          <p class="demo-note" data-en="Demo: open your account — after approval, use the 7-day free trial." data-bn="ডেমো: অ্যাকাউন্ট খুলুন — অনুমোদনের পর ৭ দিন ফ্রি ট্রায়াল চালাতে পারবেন।">Demo: open your account — after approval, use the 7-day free trial.</p>
           <p class="trust-line">
             <span data-en="7-day free trial" data-bn="৭ দিন ফ্রি ট্রায়াল">7-day free trial</span>
             <span data-en="bKash/Nagad Send Money: 01737845239" data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239">bKash/Nagad Send Money: 01737845239</span>
@@ -906,21 +908,51 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
               <span class="per" data-en="per year — save ৳1,989 vs monthly" data-bn="প্রতি বছরে — মাসিকের তুলনায় ৳১,৯৮৯ সাশ্রয়">per year — save ৳1,989 vs monthly</span>
             </div>
           </div>
-          <p class="price-note" data-en="Order on WhatsApp and try it free for 7 days — we help set up your menu. If it suits your restaurant, continue by bKash/Nagad Send Money to 01737845239 (personal) — no obligation." data-bn="WhatsApp-এ অর্ডার করে ৭ দিন ফ্রি ব্যবহার করুন — আপনার মেনু সেটআপে আমরা সাহায্য করব। রেস্টুরেন্টে মানালে বিকাশ/নগদে 01737845239 (পার্সোনাল) নম্বরে সেন্ড মানি করে চালিয়ে যান — কোনো বাধ্যবাধকতা নেই।">Order on WhatsApp and try it free for 7 days — we help set up your menu. If it suits your restaurant, continue by bKash/Nagad Send Money to 01737845239 (personal) — no obligation.</p>
-          <div class="phone" aria-hidden="true">
-            <div class="notch"></div>
-            <div class="p-label" data-en="POS Mode" data-bn="POS মোড">POS Mode</div>
-            <div class="p-total">Restaurant<br />POS</div>
-            <div class="p-bar"><i></i></div>
-            <div class="p-rows">
-              <div class="p-row"><i style="background:#e6c877"></i><b></b></div>
-              <div class="p-row"><i style="background:#1faa55"></i><b></b></div>
-              <div class="p-row"><i style="background:#7ea6e0"></i><b></b></div>
-            </div>
-          </div>
+          <p class="price-note" data-en="Menu setup help included. bKash/Nagad Send Money: 01737845239 (personal)." data-bn="মেনু সেটআপে সাহায্য থাকবে। বিকাশ/নগদ সেন্ড মানি: 01737845239 (পার্সোনাল)।">Menu setup help included. bKash/Nagad Send Money: 01737845239 (personal).</p>
         </aside>
       </article>
 
+
+      <article class="app-feature rv" id="bizkarbarCard">
+        <div class="app-main">
+          <span class="live-badge" data-en="Live now — ready to use" data-bn="লাইভ আছে — এখনই ব্যবহার করা যাবে">Live now — ready to use</span>
+          <p class="app-cat" data-en="Shop &amp; Business Software" data-bn="দোকান ও ব্যবসার সফটওয়্যার">Shop &amp; Business Software</p>
+          <h3>BizKarbar <span data-en="(বিজকারবার)" data-bn="(বিজকারবার)">(বিজকারবার)</span></h3>
+          <p class="app-slogan" data-en="One solution for every kind of business — BizKarbar" data-bn="সব ধরনের ব্যবসার একটাই সমাধান — বিজকারবার">One solution for every kind of business — BizKarbar</p>
+          <p class="for" data-en="Stock, sales, purchase, due book, expenses and reports for any shop — with modules for your shop type." data-bn="যেকোনো দোকানের স্টক, বিক্রি, কেনাকাটা, বাকির খাতা, খরচ আর রিপোর্ট — আপনার দোকানের ধরন অনুযায়ী মডিউলসহ।">Stock, sales, purchase, due book, expenses and reports for any shop — with modules for your shop type.</p>
+          <ul class="check-list">
+            <li data-en="Stock, sales &amp; purchase" data-bn="স্টক, বিক্রি ও কেনাকাটা">Stock, sales &amp; purchase</li>
+            <li data-en="Due book (বাকির খাতা) &amp; expenses" data-bn="বাকির খাতা ও খরচ">Due book (বাকির খাতা) &amp; expenses</li>
+            <li data-en="Board shop: sheet ↔ sft, interior orders" data-bn="বোর্ডের দোকান: শিট ↔ sft, ইন্টেরিয়র অর্ডার">Board shop: sheet ↔ sft, interior orders</li>
+            <li data-en="Owner &amp; accountant roles, reports" data-bn="মালিক ও হিসাবরক্ষকের আলাদা ভূমিকা, রিপোর্ট">Owner &amp; accountant roles, reports</li>
+          </ul>
+          <div class="app-actions">
+            <a class="btn btn-wa" href="https://wa.me/8801737845239?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%E0%A6%B8%E0%A6%AB%E0%A6%9F%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%9F%E0%A6%BE%20%E0%A6%A8%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" data-en="Order on WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order on WhatsApp</a>
+            <a class="btn btn-dark" href="https://bizkarbar.razanurullah.com" target="_blank" rel="noopener" data-en="Demo" data-bn="ডেমো দেখুন">Demo</a>
+            <a class="btn btn-gold" href="apps/bizkarbar.html" data-en="Full details, guide &amp; videos" data-bn="বিস্তারিত, গাইড ও ভিডিও">Full details, guide &amp; videos</a>
+          </div>
+          <p class="demo-note" data-en="Demo: open your account — after approval, use the 7-day free trial." data-bn="ডেমো: অ্যাকাউন্ট খুলুন — অনুমোদনের পর ৭ দিন ফ্রি ট্রায়াল চালাতে পারবেন।">Demo: open your account — after approval, use the 7-day free trial.</p>
+          <p class="trust-line">
+            <span data-en="7-day free trial" data-bn="৭ দিন ফ্রি ট্রায়াল">7-day free trial</span>
+            <span data-en="bKash/Nagad Send Money: 01737845239" data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239">bKash/Nagad Send Money: 01737845239</span>
+          </p>
+        </div>
+        <aside class="price-panel" aria-label="BizKarbar price" data-aria-en="BizKarbar price" data-aria-bn="বিজকারবারের দাম">
+          <p class="trial"><span data-en="First" data-bn="প্রথম">First</span> <em data-en="7 days" data-bn="৭ দিন">7 days</em> <span data-en="completely free" data-bn="সম্পূর্ণ ফ্রি">completely free</span></p>
+          <div class="price-rows">
+            <div class="price-row">
+              <span class="amt" data-en="৳999" data-bn="৳৯৯৯">৳999</span>
+              <span class="per" data-en="per month" data-bn="প্রতি মাসে">per month</span>
+            </div>
+            <div class="price-row">
+              <span class="amt" data-en="৳9,999" data-bn="৳৯,৯৯৯">৳9,999</span>
+              <span class="per" data-en="per year — save ৳1,989 vs monthly" data-bn="প্রতি বছরে — মাসিকের তুলনায় ৳১,৯৮৯ সাশ্রয়">per year — save ৳1,989 vs monthly</span>
+            </div>
+          </div>
+          <p class="price-note" data-en="bKash/Nagad Send Money: 01737845239 (personal)." data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239 (পার্সোনাল)।">bKash/Nagad Send Money: 01737845239 (personal).</p>
+          <img class="bk-logo" src="assets/bizkarbar-logo.webp" alt="BizKarbar logo" data-alt-en="BizKarbar logo" data-alt-bn="বিজকারবারের লোগো" width="96" height="96" loading="lazy" decoding="async" />
+        </aside>
+      </article>
 
       <div class="venture-grid">
         <article class="venture rv">
