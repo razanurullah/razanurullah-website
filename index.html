@@ -38,7 +38,8 @@
 <script>document.documentElement.classList.add("js");window.__revealWatchdog=setTimeout(function(){document.documentElement.classList.remove("js");},4500);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Cormorant+Garamond:ital,wght@1,600&amp;family=Noto+Serif+Bengali:wght@600;700&amp;family=Hind+Siliguri:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="assets/photo-560.webp" imagesrcset="assets/photo-560.webp 560w, assets/photo-900.webp 900w" imagesizes="(max-width:560px) 79vw, 508px" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Cormorant+Garamond:ital,wght@1,600&amp;family=Noto+Serif+Bengali:wght@600;700&amp;family=Hind+Siliguri:wght@400;600;700&amp;display=swap" rel="stylesheet" />
 <style>
   /* ============ RAZANUR ULLAH — design system ============
      Midnight navy + gold. Category flow: hero → about →
@@ -95,7 +96,7 @@
   .brand-sub{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2);font-weight:600;white-space:nowrap}
   .nav-right{display:flex;align-items:center;gap:10px}
   .nav-links{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.045);border:1px solid var(--line-soft);border-radius:999px;padding:4px}
-  .nav-links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--mist);padding:9px 17px;min-height:42px;display:inline-flex;align-items:center;white-space:nowrap;border-radius:999px;transition:color .25s,background .3s}
+  .nav-links a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mist);padding:9px 17px;min-height:42px;display:inline-flex;align-items:center;white-space:nowrap;border-radius:999px;transition:color .25s,background .3s}
   .nav-links a:hover{color:#fff}
   .nav-links a.active{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);font-weight:700}
   .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;min-height:48px;white-space:nowrap;box-shadow:0 10px 28px rgba(201,162,75,.35);transition:transform .25s var(--ease),box-shadow .25s}
@@ -523,7 +524,7 @@
   .svc-cta{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:20px;background:linear-gradient(120deg,var(--gold-2),var(--gold) 60%,#a9832f);color:var(--navy);border-radius:26px;padding:34px 36px;box-shadow:0 30px 64px rgba(201,162,75,.26)}
   .svc-cta .txt{flex:1;min-width:250px}
   .svc-cta b{font-size:26px;font-weight:800;display:block;line-height:1.3;letter-spacing:-.015em}
-  .svc-cta span{color:rgba(4,11,26,.78);font-size:15.5px;font-weight:500}
+  .svc-cta span{color:rgba(4,11,26,.78);font-size:15.5px;font-weight:600}
 
   /* ---------- Media / Razanur Talks ---------- */
   .media{background:radial-gradient(820px 460px at 108% 0%,rgba(38,74,140,.35),transparent 60%),var(--navy-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);overflow:hidden}
@@ -718,6 +719,39 @@
     .rv,.rv-l,.rv-r{opacity:1;transform:none}
     .cred-pill{animation:none}
   }
+  /* ---------- Light animation + design polish (25 Dec 2026) ----------
+     CSS/JS only, no library. Navy + gold + white only. */
+  /* breathing space (modest — homepage stays compact) */
+  section{padding:72px 0}
+  .sec-head{margin-bottom:44px}
+  .about-grid,.venture-grid,.audience-grid,.svc-grid,.exp-grid,.edu-grid,.legal-grid{gap:20px}
+  @media (max-width:700px){section{padding:52px 0}.sec-head{margin-bottom:34px}}
+  /* gold underline under section headings */
+  .sec-head h2,.journey-left h2,.contact h2{position:relative;padding-bottom:16px}
+  .sec-head h2::after,.journey-left h2::after,.contact h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold-3));box-shadow:0 4px 14px rgba(201,162,75,.45)}
+  /* soft shadows + hover/touch lift with gold glow on cards */
+  .venture,.exp-card,.aud-card,.quote-card,.legal-card,.fact,.channel-card,.about-card,.journey-card{box-shadow:0 18px 44px rgba(2,6,16,.34)}
+  .venture,.svc,.exp-card,.aud-card,.quote-card,.legal-card,.fact,.hstat{transition:transform .35s var(--ease),box-shadow .35s,border-color .35s,opacity .9s var(--ease)}
+  .venture:hover,.exp-card:hover,.aud-card:hover,.quote-card:hover,.legal-card:hover,.fact:hover{transform:translateY(-6px);border-color:rgba(230,200,119,.6);box-shadow:0 28px 60px rgba(2,6,16,.5),0 0 0 1px rgba(230,200,119,.22),0 14px 38px rgba(201,162,75,.18)}
+  .hstat:hover{box-shadow:0 26px 54px rgba(2,6,16,.48),0 0 0 1px rgba(230,200,119,.25),0 12px 32px rgba(201,162,75,.16)}
+  .venture:active,.svc:active,.exp-card:active,.aud-card:active,.quote-card:active,.legal-card:active,.fact:active,.hstat:active{transform:translateY(-2px) scale(.995)}
+  /* golden particles drifting in hero (pure CSS, two dot layers) */
+  .hero-grid{z-index:1}
+  .hero .grain::before,.hero .grain::after{content:"";position:absolute;inset:-12% 0;pointer-events:none;background-image:radial-gradient(circle,rgba(230,200,119,.85) 1.4px,transparent 2.6px),radial-gradient(circle,rgba(244,227,178,.6) 1px,transparent 2.2px);background-size:190px 190px,260px 260px;background-position:24px 40px,120px 150px;mask-image:linear-gradient(180deg,#000 60%,transparent);-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent)}
+  .hero .grain::before{opacity:.32;animation:particleDrift 22s ease-in-out infinite alternate}
+  .hero .grain::after{opacity:.18;background-size:300px 300px,150px 150px;background-position:180px 90px,60px 210px;animation:particleDrift 30s ease-in-out infinite alternate-reverse}
+  @keyframes particleDrift{from{transform:translateY(14px)}to{transform:translateY(-22px)}}
+  /* typing hero lines: reserve height, blinking gold caret */
+  .hero h1 .line{min-height:1.04em}
+  .hero h1 .line>span.typing::after{content:"";display:inline-block;width:4px;height:.82em;margin-left:6px;vertical-align:-.08em;border-radius:2px;background:var(--gold-2);box-shadow:0 0 12px rgba(230,200,119,.7);animation:caretBlink .8s steps(1) infinite}
+  @keyframes caretBlink{50%{opacity:0}}
+  /* journey years light up one by one on scroll */
+  .year-tab.lit{border-color:rgba(230,200,119,.65);color:#fff;box-shadow:0 10px 26px rgba(201,162,75,.22),inset 0 0 0 1px rgba(230,200,119,.18)}
+  .year-tab.active.lit{color:var(--navy)}
+  @media (prefers-reduced-motion:reduce){
+    .hero .grain::before,.hero .grain::after,.hero h1 .line>span.typing::after{animation:none!important}
+    .venture:hover,.exp-card:hover,.aud-card:hover,.quote-card:hover,.legal-card:hover,.fact:hover{transform:none}
+  }
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJV4M83N8"></script>
@@ -730,7 +764,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Razanur Ullah — home" data-aria-en="Razanur Ullah — home" data-aria-bn="রেজানুর উল্লাহ — হোম">
-      <img class="brand-logo" src="assets/logo.png" alt="Razanur Ullah" width="660" height="302" />
+      <img class="brand-logo" src="assets/logo.png" alt="Razanur Ullah" width="360" height="165" />
     </a>
     <div class="nav-right">
       <nav class="nav-links" id="navLinks" aria-label="Main" data-aria-en="Main" data-aria-bn="প্রধান মেনু">
@@ -783,7 +817,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
         </div>
         <div class="portrait-col">
           <div class="portrait-frame">
-            <div class="portrait"><img id="heroImg" src="assets/photo-e3e5aea4.webp" alt="Razanur Ullah speaking with a microphone" data-alt-en="Razanur Ullah speaking with a microphone" data-alt-bn="মাইক্রোফোন হাতে বক্তব্য দিচ্ছেন রেজানুর উল্লাহ" width="1318" height="1505" fetchpriority="high" decoding="async" /></div>
+            <div class="portrait"><img id="heroImg" src="assets/photo-560.webp" srcset="assets/photo-560.webp 560w, assets/photo-900.webp 900w" sizes="(max-width:560px) 79vw, 508px" alt="Razanur Ullah speaking with a microphone" data-alt-en="Razanur Ullah speaking with a microphone" data-alt-bn="মাইক্রোফোন হাতে বক্তব্য দিচ্ছেন রেজানুর উল্লাহ" width="900" height="1028" fetchpriority="high" decoding="async" /></div>
             <div class="follow-chip">
               <div class="num" data-en="13.7k+" data-bn="১৩.৭ হাজার+">13.7k+</div>
               <div class="lbl" data-en="Razanur Talks followers" data-bn="Razanur Talks ফলোয়ার">Razanur Talks followers</div>
@@ -828,7 +862,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
       </div>
       <div class="about-grid">
         <div class="about-photo rv-l">
-          <img src="assets/photo-e3e5aea4.webp" alt="Portrait of Razanur Ullah" width="1318" data-alt-en="Portrait of Razanur Ullah" data-alt-bn="রেজানুর উল্লাহর ছবি" height="1505" loading="lazy" decoding="async" />
+          <img src="assets/photo-560.webp" srcset="assets/photo-560.webp 560w, assets/photo-900.webp 900w" sizes="(max-width:560px) 90vw, 480px" alt="Portrait of Razanur Ullah" width="900" data-alt-en="Portrait of Razanur Ullah" data-alt-bn="রেজানুর উল্লাহর ছবি" height="1028" loading="lazy" decoding="async" />
           <div class="cap">
             <small>Learn · Grow · Lead</small>
             <b data-en="Hotel GM &amp; System Builder" data-bn="হোটেল জিএম ও সিস্টেম বিল্ডার">Hotel GM &amp; System Builder</b>
@@ -1710,7 +1744,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
     nav.classList.toggle('scrolled', y > 30);
     if (toTop) toTop.classList.toggle('show', y > 700);
     if (!reduced && y < window.innerHeight * 1.2) {
-      if (heroImg) heroImg.style.transform = 'translateY(' + Math.min(y * 0.04, 24) + 'px)';
+      if (heroImg) heroImg.style.transform = 'translateY(' + Math.min(y * 0.06, 32) + 'px)';
       if (halo) halo.style.transform = 'translateY(' + (y * 0.16) + 'px)';
     }
     ticking = false;
@@ -1793,6 +1827,61 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
   }
   window.addEventListener('hashchange', workFromHash);
   workFromHash();
+
+  /* ===== Typing hero lines (light, no library) ===== */
+  var typeSpans = document.querySelectorAll('.hero h1 .line > span');
+  var typeTimers = [];
+  function clearTypeTimers(){ typeTimers.forEach(clearTimeout); typeTimers = []; }
+  function typeHero(){
+    clearTypeTimers();
+    if (!typeSpans.length) return;
+    var lines = [];
+    typeSpans.forEach(function(s){ lines.push(s.getAttribute('data-' + currentLang) || s.textContent); });
+    if (reduced) {
+      typeSpans.forEach(function(s, i){ s.classList.remove('typing'); s.textContent = lines[i]; });
+      return;
+    }
+    typeSpans.forEach(function(s){ s.classList.remove('typing'); s.textContent = ''; });
+    var li = 0;
+    function typeLine(){
+      if (li >= lines.length) return;
+      var span = typeSpans[li], chars = Array.from(lines[li]), ci = 0;
+      span.classList.add('typing');
+      (function tick(){
+        ci++;
+        span.textContent = chars.slice(0, ci).join('');
+        if (ci < chars.length) { typeTimers.push(setTimeout(tick, 42)); return; }
+        typeTimers.push(setTimeout(function(){
+          span.classList.remove('typing');
+          li++;
+          if (li < lines.length) typeLine();
+        }, 300));
+      })();
+    }
+    typeTimers.push(setTimeout(typeLine, 450));
+  }
+  typeHero();
+  langEn.addEventListener('click', typeHero);
+  langBn.addEventListener('click', typeHero);
+
+  /* ===== Journey years light up one by one on scroll ===== */
+  var journeySec = document.getElementById('journey');
+  if (journeySec && 'IntersectionObserver' in window) {
+    var jo = new IntersectionObserver(function(en){
+      if (!en[0].isIntersecting) return;
+      jo.disconnect();
+      var tabs = yearTabs.children;
+      for (var i = 0; i < tabs.length; i++) {
+        (function(tab, delay){
+          if (reduced) { tab.classList.add('lit'); return; }
+          setTimeout(function(){ tab.classList.add('lit'); }, delay);
+        })(tabs[i], 200 + i * 220);
+      }
+    }, { threshold: 0.25 });
+    jo.observe(journeySec);
+  } else if (journeySec) {
+    for (var t = 0; t < yearTabs.children.length; t++) yearTabs.children[t].classList.add('lit');
+  }
 
 })();
 </script>
