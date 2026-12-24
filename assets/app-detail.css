@@ -45,7 +45,7 @@ h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px;line-height:1.2}
 .vcard .vbody{padding:18px 20px}.vcard h3{color:var(--gold-3);margin-bottom:4px}.vcard p{color:var(--mist);font-size:14.5px}
 .price-panel{background:linear-gradient(160deg,rgba(201,162,75,.16),var(--card));border:1px solid var(--line);border-radius:26px;padding:30px}
 .price{font-size:clamp(30px,5vw,44px);font-weight:800;color:var(--gold-2)}
-.price small{font-size:16px;color:var(--mist);font-weight:500}
+.price small{font-size:16px;color:var(--mist);font-weight:600}
 .order-steps{margin:16px 0 4px 20px;color:var(--mist)}.order-steps li{margin:7px 0}
 details{background:var(--card);border:1px solid var(--line-soft);border-radius:16px;padding:17px 20px;margin-bottom:11px}
 summary{cursor:pointer;font-weight:700;color:var(--gold-3)}

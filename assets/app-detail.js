@@ -69,3 +69,15 @@
     });
   }
 })();
+
+/* Lazy video posters: load poster only near viewport; video itself preload=none until play. */
+(function(){
+  var vids=document.querySelectorAll('video[data-poster]');
+  function show(v){ if(v.dataset.poster){ v.poster=v.dataset.poster; delete v.dataset.poster; } }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } });
+    },{rootMargin:'400px'});
+    vids.forEach(function(v){ io.observe(v); });
+  }else{ vids.forEach(show); }
+})();
