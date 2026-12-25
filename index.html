@@ -752,6 +752,18 @@
     .hero .grain::before,.hero .grain::after,.hero h1 .line>span.typing::after{animation:none!important}
     .venture:hover,.exp-card:hover,.aud-card:hover,.quote-card:hover,.legal-card:hover,.fact:hover{transform:none}
   }
+  /* ---------- Proof strip + POS demo login (26 Dec 2026) ---------- */
+  .proof-strip{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-top:26px;padding:16px 20px;border:1px solid rgba(230,200,119,.5);border-radius:18px;background:linear-gradient(120deg,rgba(201,162,75,.18),rgba(201,162,75,.05));box-shadow:0 18px 44px rgba(2,6,16,.35)}
+  .proof-strip .proof-dot{width:10px;height:10px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.55);animation:pulse 2.2s infinite;flex:none}
+  .proof-strip p{flex:1 1 260px;min-width:0;font-size:15.5px;font-weight:600;line-height:1.55;color:var(--mist)}
+  .proof-strip strong{color:#fff}
+  .proof-strip .proof-num{color:var(--gold-3);font-weight:800;white-space:nowrap}
+  .proof-strip a{flex:none;font-weight:800;font-size:15px;color:var(--gold-3);text-decoration:none;border-bottom:2px solid rgba(230,200,119,.55);padding-bottom:2px}
+  .proof-strip a:hover{color:#fff;border-color:var(--gold-2)}
+  .demo-login{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:14.5px;font-weight:700;color:var(--gold-3)}
+  .demo-login code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14.5px;font-weight:700;color:#fff;background:rgba(201,162,75,.16);border:1px solid rgba(230,200,119,.6);border-radius:9px;padding:4px 11px;letter-spacing:.02em}
+  @media (max-width:560px){.proof-strip{padding:14px 16px;margin-top:20px}.proof-strip p{font-size:14.5px}}
+  @media (prefers-reduced-motion:reduce){.proof-strip .proof-dot{animation:none!important}}
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJV4M83N8"></script>
@@ -853,6 +865,15 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
 
   <div class="motto" aria-label="Learn, Grow, Lead"><span>Learn<i class="diamond" aria-hidden="true">◆</i>Grow<i class="diamond" aria-hidden="true">◆</i>Lead</span></div>
 
+  <!-- PROOF STRIP -->
+  <div class="wrap">
+    <div class="proof-strip rv" role="note">
+      <span class="proof-dot" aria-hidden="true"></span>
+      <p><strong data-en="Proven in real use:" data-bn="বাস্তব ব্যবহারে প্রমাণিত:">Proven in real use:</strong> <span data-en="Restaurant POS runs every day at Mughal Darbar Heritage Hotel &amp; Resort —" data-bn="Restaurant POS প্রতিদিন চলছে মুঘল দরবার হেরিটেজ হোটেল অ্যান্ড রিসোর্টে —">Restaurant POS runs every day at Mughal Darbar Heritage Hotel &amp; Resort —</span> <span class="proof-num" data-en="1,084 orders" data-bn="১,০৮৪টি অর্ডার">1,084 orders</span> <span data-en="handled in December 2026 alone." data-bn="সামলেছে শুধু ডিসেম্বর ২০২৬-এই।">handled in December 2026 alone.</span></p>
+      <a href="#ventures" data-en="See the POS →" data-bn="POS দেখুন →">See the POS →</a>
+    </div>
+  </div>
+
   <!-- ABOUT -->
   <section id="about">
     <div class="wrap">
@@ -920,7 +941,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
       <div class="sec-head rv">
         <p class="kicker" data-en="Ventures" data-bn="উদ্যোগ">Ventures</p>
         <h2><span data-en="Systems &amp; platforms built" data-bn="বাস্তব কাজ থেকে বানানো">Systems &amp; platforms built</span> <span class="gold-i" data-en="from real work." data-bn="সিস্টেম ও প্ল্যাটফর্ম।">from real work.</span></h2>
-        <p data-en="Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management, Restaurant POS and BizKarbar are live now." data-bn="প্রতিটা উদ্যোগই রেজানুরের নিজের কাজ থেকে বানানো — হিসাব, কাজ আর ব্যবস্থাপনা সহজ করার জন্য। Money Management, Restaurant POS আর বিজকারবার এখন লাইভ।">Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management and Restaurant POS are live now.</p>
+        <p data-en="Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management, Restaurant POS and BizKarbar are live now, and সোনামণি শিখি is free for children aged 4–7." data-bn="প্রতিটা উদ্যোগই রেজানুরের নিজের কাজ থেকে বানানো — হিসাব, কাজ আর ব্যবস্থাপনা সহজ করার জন্য। Money Management, Restaurant POS আর বিজকারবার এখন লাইভ, আর ৪–৭ বছরের শিশুদের জন্য সোনামণি শিখি ফ্রি।">Every venture here was built from Razanur’s own work — to make accounts, work and management simpler. Money Management, Restaurant POS and BizKarbar are live now, and সোনামণি শিখি is free for children aged 4–7.</p>
       </div>
 
       <article class="app-feature rv" id="appCard">
@@ -984,7 +1005,8 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
             <a class="btn btn-gold" href="apps/restaurant-pos.html" data-en="Full details, guide &amp; videos" data-bn="বিস্তারিত, গাইড ও ভিডিও">Full details, guide &amp; videos</a>
           </div>
           <a class="app-url" href="https://pos.razanurullah.com" target="_blank" rel="noopener"><span>pos.razanurullah.com</span><span class="url-arrow" aria-hidden="true">↗</span></a>
-          <p class="demo-note" data-en="Demo: open your account — after approval, use the 7-day free trial." data-bn="ডেমো: অ্যাকাউন্ট খুলুন — অনুমোদনের পর ৭ দিন ফ্রি ট্রায়াল চালাতে পারবেন।">Demo: open your account — after approval, use the 7-day free trial.</p>
+          <p class="demo-login"><span data-en="Try it now — demo login:" data-bn="এখনই চেষ্টা করুন — ডেমো লগইন:">Try it now — demo login:</span><code>demo</code><span aria-hidden="true">/</span><code>demo123</code></p>
+          <p class="demo-note" data-en="Or open your own account — after approval, use the 7-day free trial." data-bn="অথবা নিজের অ্যাকাউন্ট খুলুন — অনুমোদনের পর ৭ দিন ফ্রি ট্রায়াল চালাতে পারবেন।">Or open your own account — after approval, use the 7-day free trial.</p>
           <p class="trust-line">
             <span data-en="7-day free trial" data-bn="৭ দিন ফ্রি ট্রায়াল">7-day free trial</span>
             <span data-en="bKash/Nagad Send Money: 01737845239" data-bn="বিকাশ/নগদ সেন্ড মানি: 01737845239">bKash/Nagad Send Money: 01737845239</span>
