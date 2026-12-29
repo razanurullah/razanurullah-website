@@ -833,6 +833,154 @@
     .btn{padding:11px 20px;min-height:48px}
   }
 </style>
+<style>
+  /* ---------- Compact minimum: ~1/3 smaller (30 Dec 2026) ----------
+     Screenshots: hero/photo/cards/headline and app cards were
+     oversized on mobile. Premium navy+gold kept, readable,
+     tap targets >=42px. Duplicate GM badge: cred-pill on the
+     photo hidden, hero-badge (full hotel name) kept as the one. */
+  .cred-pill{display:none!important}
+  /* nav */
+  .nav-in{min-height:52px;margin-top:8px;padding:5px 8px 5px 14px}
+  .brand-logo{height:38px;max-width:108px}
+  .brand{min-height:40px}
+  .lang-toggle button{padding:7px 11px;min-height:38px;font-size:12.5px}
+  .menu-btn{width:40px;height:40px;font-size:17px}
+  .nav-cta{padding:9px 16px;min-height:42px;font-size:14px}
+  .nav-links a{padding:7px 13px;min-height:38px;font-size:14px}
+  /* hero */
+  .hero{padding:96px 0 34px}
+  .hero-grid{gap:28px}
+  .portrait-frame{max-width:340px}
+  .hero-badge{padding:6px 12px;font-size:clamp(8.5px,2.3vw,11px)}
+  .role-line{margin-top:10px;font-size:clamp(9px,2.5vw,11.5px)}
+  .hero h1{font-size:clamp(30px,3.8vw,48px);line-height:1.08;margin-top:10px}
+  .hero-lead{margin-top:10px;font-size:14.5px;line-height:1.6}
+  .hero-actions{margin-top:14px;gap:9px}
+  .btn{padding:9px 18px;min-height:44px;font-size:14px;gap:7px}
+  .hero-stats{margin-top:14px;gap:8px}
+  .hstat{padding:9px 10px 8px;border-radius:13px}
+  .hstat .n{font-size:clamp(17px,1.9vw,22px)}
+  .hstat .t{font-size:11px;line-height:1.4;margin-top:2px}
+  html[lang="bn"] .hstat .t{font-size:12px}
+  .follow-chip{padding:8px 12px;border-radius:12px;top:40px}
+  .follow-chip .num{font-size:19px}.follow-chip .lbl{font-size:10.5px}
+  /* floating LIVE cards */
+  .float-card{min-width:0;width:118px;max-width:118px;padding:7px 10px;border-radius:12px;gap:1px}
+  .float-card .fc-top{font-size:9px;letter-spacing:.1em;gap:5px}
+  .float-card .fc-dot{width:6px;height:6px}
+  .float-card b{font-size:12.5px;line-height:1.2}
+  .float-card small{font-size:10px;line-height:1.3}
+  .fc-money{left:-18px;top:10%}.fc-pos{left:-22px;top:58%}.fc-biz{right:-16px;top:40%}
+  .motto{padding:10px 18px 0;gap:14px}
+  .motto span{font-size:clamp(15px,2vw,20px)}
+  .proof-strip{margin-top:12px;padding:10px 14px;border-radius:14px;gap:8px 12px}
+  .proof-strip p{font-size:13.5px;line-height:1.5}
+  .proof-strip a{font-size:13.5px}
+  /* sections */
+  section{padding:38px 0}
+  .sec-head{margin-bottom:20px}
+  .sec-head h2,.journey-left h2,.contact h2{font-size:clamp(23px,3vw,31px);padding-bottom:10px}
+  .sec-head p,.contact .lead,.journey-left>p{margin-top:8px;font-size:14px;line-height:1.58}
+  .kicker{padding:5px 11px;margin-bottom:9px;font-size:10.5px}
+  html[lang="bn"] .kicker{font-size:12.5px}
+  .portfolio-tabs{padding-top:26px;gap:7px}
+  .portfolio-tabs button{padding:8px 17px;min-height:42px;font-size:13.5px}
+  /* app cards */
+  .app-feature{margin-top:14px;border-radius:20px}
+  .app-main{padding:17px 19px 16px}
+  .live-badge{padding:5px 11px;font-size:12px;gap:7px}
+  .app-cat{margin-top:10px;font-size:10.5px}
+  html[lang="bn"] .app-cat{font-size:12.5px}
+  .app-main h3{font-size:clamp(21px,2.5vw,26px);margin-top:5px}
+  .app-main .for{font-size:13.5px;margin-top:6px;line-height:1.55}
+  .app-slogan{font-size:15px;margin-top:4px}
+  .check-list{margin-top:11px;gap:6px 16px}
+  .check-list li{font-size:13px;line-height:1.45;padding-left:24px}
+  .check-list li::before{width:17px;height:17px;font-size:10px;top:1px}
+  .app-actions{margin-top:13px;gap:7px}
+  .app-url{margin-top:10px;padding:6px 12px;font-size:13.5px}
+  .demo-note{margin-top:8px;font-size:12.5px}
+  .trust-line{margin-top:8px;font-size:12px;gap:5px 14px}
+  .demo-login{margin-top:9px;font-size:13px;gap:6px}
+  .demo-login code{font-size:13px;padding:3px 8px;border-radius:7px}
+  .price-panel{padding:17px 19px}
+  .price-panel .trial{font-size:clamp(18px,2.4vw,23px)}
+  .price-rows{margin-top:10px}
+  .price-row{padding:7px 3px;gap:12px}
+  .price-row .amt{font-size:23px}
+  .price-row .per{font-size:12.5px}
+  .price-note{margin-top:8px;font-size:12.5px;line-height:1.55}
+  .bk-logo{width:62px;height:62px;border-radius:16px;margin:10px auto 0}
+  /* venture / other cards */
+  .venture-grid{margin-top:12px;gap:12px}
+  .v-visual{height:104px;padding:13px 16px}
+  .venture.wide .v-visual{height:116px}
+  .v-head h3{font-size:19px;margin-top:4px}
+  .v-body{padding:14px 16px 15px}
+  .v-lead{font-size:16px}
+  .v-body>p{font-size:13.5px;margin-top:7px;line-height:1.6}
+  .v-stats{gap:9px;margin-top:11px;padding-top:10px}
+  .v-link{padding-top:10px;min-height:40px;font-size:13.5px}
+  .about-photo{min-height:340px}
+  .about-card{padding:19px 19px;border-radius:19px}
+  .about-card p{font-size:14.5px;line-height:1.65}
+  .fact{padding:12px}
+  .stats{margin-top:34px}.stat{padding:15px 10px 16px}
+  .stat .n{font-size:clamp(20px,2.7vw,28px)}
+  /* mobile */
+  @media (max-width:920px){
+    body{padding-bottom:calc(56px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .hero{padding-top:78px;padding-bottom:28px}
+    .portrait-frame{max-width:min(56vw,252px)}
+    .hero-badge{order:2;margin-top:16px}
+    .hero-actions{margin-top:14px}
+    .hero-actions .btn{width:100%;min-height:46px;font-size:14.5px;border-radius:13px}
+    .hero-stats{margin-top:14px}
+    .fc-money{left:0;top:6%}.fc-pos{left:0;top:60%}.fc-biz{right:0;top:34%}
+    .float-card{width:96px;max-width:96px;padding:6px 8px}
+    .float-card b{font-size:11.5px}
+    .bottom-nav{padding:5px 4px calc(5px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+    .bottom-nav a{gap:2px;font-size:10px;padding:5px 2px 4px;min-height:45px;border-radius:11px}
+    .bottom-nav a svg{width:18px;height:18px}
+    .bottom-nav a::before{top:-6px;width:26px;height:3px}
+    .bottom-nav a.center .c-ic{width:34px;height:34px;border-radius:11px;margin-top:-14px;border-width:2px}
+    .toast{bottom:calc(70px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  }
+  @media (max-width:700px){
+    section{padding:28px 0}.sec-head{margin-bottom:16px}
+    .hero{padding-top:74px}
+    .portfolio-tabs{padding-top:20px}
+  }
+  @media (max-width:560px){
+    .nav-in{min-height:50px;margin-top:7px;padding:5px 7px 5px 11px}
+    .brand-logo{height:34px;max-width:92px}
+    .lang-toggle button{padding:6px 9px;min-height:37px;font-size:12px}
+    .menu-btn{width:38px;height:38px}
+    .hero-badge{width:100%;max-width:calc(100vw - 30px);box-sizing:border-box;margin-top:14px;padding:7px 10px;font-size:9.5px;letter-spacing:.03em;border-radius:18px}
+    html[lang="bn"] .hero-badge{font-size:11.5px}
+    .role-line{font-size:9.5px;letter-spacing:.1em;margin-top:9px;line-height:1.5}
+    .hero h1{font-size:26px;margin-top:8px}
+    .hero-lead{font-size:13.5px;line-height:1.58;margin-top:9px}
+    .hstat{padding:8px 8px 7px}
+    .hstat .n{font-size:16px}.hstat .t{font-size:10px}
+    .app-main{padding:15px 15px 14px}
+    .price-panel{padding:15px 15px}
+    .app-actions .btn{flex:1 1 auto}
+    .v-visual{height:96px;padding:12px 14px}
+    .v-body{padding:13px 14px 14px}
+    .about-card{padding:16px 15px}
+    .proof-strip{padding:10px 12px;margin-top:11px}
+    .proof-strip p{font-size:13px}
+    .btn{padding:9px 16px;min-height:44px}
+  }
+  @media (max-width:420px){
+    .float-card{width:88px;max-width:88px;padding:6px 8px}
+    .float-card small{display:none}
+    .fc-money{top:4%}.fc-pos{top:62%}.fc-biz{top:32%}
+    .portfolio-tabs button{padding:8px 14px;font-size:13px}
+  }
+</style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJV4M83N8"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-6VJV4M83N8');
