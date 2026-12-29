@@ -988,6 +988,29 @@
     .portfolio-tabs button{padding:8px 14px;font-size:13px}
   }
 </style>
+<style>
+  /* ---------- Hero minimum (30 Dec 2026): no floating cards,
+     no GM pill/badge, no stat cards. Photo small, short copy,
+     2 buttons only. ---------- */
+  .hero{padding:84px 0 24px}
+  .hero-grid{gap:24px}
+  .portrait-col{animation:none;opacity:1}
+  .portrait-frame{width:260px;max-width:100%;margin:0 auto}
+  .role-line{margin-top:0}
+  .hero h1{font-size:clamp(28px,3.4vw,42px);margin-top:8px}
+  .hero-lead{margin-top:8px;font-size:14px;line-height:1.55}
+  .hero-actions{margin-top:12px;gap:8px;flex-wrap:nowrap}
+  .hero-actions .btn{flex:1 1 0;justify-content:center;text-align:center}
+  .motto{padding:6px 18px 0}
+  @media (max-width:920px){
+    .hero{padding-top:70px;padding-bottom:20px}
+    .portrait-frame{width:min(46vw,190px);max-width:min(46vw,190px)}
+    .role-line{margin-top:14px}
+    .hero h1{font-size:25px}
+    .hero-actions{flex-direction:row}
+    .hero-actions .btn{width:auto;min-height:44px;font-size:13.5px;padding:9px 10px;border-radius:12px}
+  }
+</style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6VJV4M83N8"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-6VJV4M83N8');
@@ -1028,7 +1051,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="role-line"><b data-en="General Manager" data-bn="জেনারেল ম্যানেজার">General Manager</b><span class="sep" aria-hidden="true">|</span><b data-en="Systems Builder" data-bn="সিস্টেম বিল্ডার">Systems Builder</b><span class="sep" aria-hidden="true">|</span><b data-en="Speaker" data-bn="বক্তা">Speaker</b></p>
+          <p class="role-line"><b data-en="Systems Builder" data-bn="সিস্টেম বিল্ডার">Systems Builder</b><span class="sep" aria-hidden="true">|</span><b data-en="Speaker" data-bn="বক্তা">Speaker</b></p>
           <h1>
             <span class="line"><span data-en="I lead people." data-bn="মানুষকে নেতৃত্ব দিই।">I lead people.</span></span>
             <span class="line"><span data-en="I build systems." data-bn="সিস্টেম বানাই।">I build systems.</span></span>
@@ -1036,48 +1059,17 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
           </h1>
           <p class="hero-lead">
             <span data-en="I am" data-bn="আমি">I am</span>
-            <strong data-en="Razanur Ullah" data-bn="রেজানুর উল্লাহ">Razanur Ullah</strong><span data-en=" — running a heritage hotel in Rangpur, building simple apps and systems for hotels and small businesses, and speaking to a growing community on" data-bn=" — রংপুরে হেরিটেজ হোটেল চালাই, হোটেল ও ছোট ব্যবসার জন্য সহজ অ্যাপ ও সিস্টেম বানাই, আর কথা বলি"> — running a heritage hotel in Rangpur, building simple apps and systems for hotels and small businesses, and speaking to a growing community on</span>
+            <strong data-en="Razanur Ullah" data-bn="রেজানুর উল্লাহ">Razanur Ullah</strong><span data-en=" — building simple apps for hotels and small businesses, and speaking on" data-bn=" — হোটেল ও ছোট ব্যবসার জন্য সহজ অ্যাপ বানাই, আর কথা বলি"> — building simple apps for hotels and small businesses, and speaking on</span>
             <strong>Razanur Talks</strong><span data-en="." data-bn="-এ।">.</span>
           </p>
           <div class="hero-actions">
-            <a class="btn btn-gold" href="https://hisab.razanurullah.com/" target="_blank" rel="noopener"><span data-en="Try Money Management Free" data-bn="Money Management ফ্রি ট্রাই করুন">Try Money Management Free</span><span aria-hidden="true">→</span></a>
+            <a class="btn btn-gold" href="#ventures"><span data-en="See My Apps" data-bn="আমার অ্যাপ দেখুন">See My Apps</span><span aria-hidden="true">→</span></a>
             <a class="btn btn-wa" href="https://wa.me/8801737845239" target="_blank" rel="noopener"><span data-en="WhatsApp Razanur" data-bn="WhatsApp-এ মেসেজ করুন">WhatsApp Razanur</span><span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="hero-stats rv">
-            <div class="hstat"><div class="n"><span class="count" data-count="13700">13,700</span><span class="plus">+</span></div><div class="t" data-en="Community on Razanur Talks" data-bn="Razanur Talks কমিউনিটি">Community on Razanur Talks</div></div>
-            <div class="hstat"><div class="n"><span class="count" data-count="3">3</span></div><div class="t" data-en="Live apps &amp; systems with guides and videos" data-bn="গাইড ও ভিডিওসহ লাইভ অ্যাপ ও সিস্টেম">Live apps &amp; systems with guides and videos</div></div>
-            <div class="hstat"><div class="n" data-en="GM" data-bn="জিএম">GM</div><div class="t" data-en="Heritage hotel &amp; resort, Rangpur — since Feb 2026" data-bn="রংপুরের হেরিটেজ হোটেল অ্যান্ড রিসোর্ট — ফেব্রুয়ারি ২০২৬ থেকে">Heritage hotel &amp; resort, Rangpur — since Feb 2026</div></div>
           </div>
         </div>
         <div class="portrait-col">
           <div class="portrait-frame">
             <div class="portrait"><img id="heroImg" src="assets/photo-560.webp" srcset="assets/photo-560.webp 560w, assets/photo-900.webp 900w" sizes="(max-width:560px) 79vw, 508px" alt="Razanur Ullah speaking with a microphone" data-alt-en="Razanur Ullah speaking with a microphone" data-alt-bn="মাইক্রোফোন হাতে বক্তব্য দিচ্ছেন রেজানুর উল্লাহ" width="900" height="1028" fetchpriority="high" decoding="async" /></div>
-            <div class="follow-chip">
-              <div class="num" data-en="13.7k+" data-bn="১৩.৭ হাজার+">13.7k+</div>
-              <div class="lbl" data-en="Razanur Talks followers" data-bn="Razanur Talks ফলোয়ার">Razanur Talks followers</div>
-            </div>
-            <div class="cred-pill">
-              <span class="dot" aria-hidden="true"></span>
-              <span>
-                <small data-en="General Manager" data-bn="জেনারেল ম্যানেজার">General Manager</small>
-                <b data-en="Mughal Darbar · since Feb 2026" data-bn="মুঘল দরবার · ফেব্রুয়ারি ২০২৬ থেকে">Mughal Darbar · since Feb 2026</b>
-              </span>
-            </div>
-            <a class="float-card fc-money" href="https://hisab.razanurullah.com" target="_blank" rel="noopener" aria-label="Money Management — live">
-              <span class="fc-top"><span class="fc-dot" aria-hidden="true"></span><span data-en="Live" data-bn="লাইভ">Live</span></span>
-              <b>Money Management</b>
-              <small data-en="৳99/month · 7 days free" data-bn="মাসে ৳৯৯ · ৭ দিন ফ্রি">৳99/month · 7 days free</small>
-            </a>
-            <a class="float-card fc-pos" href="https://pos.razanurullah.com" target="_blank" rel="noopener" aria-label="Restaurant POS — live">
-              <span class="fc-top"><span class="fc-dot" aria-hidden="true"></span><span data-en="Live" data-bn="লাইভ">Live</span></span>
-              <b>Restaurant POS</b>
-              <small data-en="৳999/month · 7 days free" data-bn="মাসে ৳৯৯৯ · ৭ দিন ফ্রি">৳999/month · 7 days free</small>
-            </a>
-            <a class="float-card fc-biz" href="https://bizkarbar.razanurullah.com" target="_blank" rel="noopener" aria-label="BizKarbar — live">
-              <span class="fc-top"><span class="fc-dot" aria-hidden="true"></span><span data-en="Live" data-bn="লাইভ">Live</span></span>
-              <b data-en="BizKarbar" data-bn="বিজকারবার">BizKarbar</b>
-              <small data-en="৳999/month · 7 days free" data-bn="মাসে ৳৯৯৯ · ৭ দিন ফ্রি">৳999/month · 7 days free</small>
-            </a>
           </div>
         </div>
       </div>
